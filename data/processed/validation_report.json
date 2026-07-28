@@ -2,19 +2,25 @@
   "quality_threshold": 70.0,
   "reports": [
     {
-      "dataset_name": "sample_nonprofit_funding",
+      "dataset_name": "irs_990_county",
       "quality_score": 100.0,
       "missing_value_pct": 0.0,
       "duplicate_count": 0,
       "duplicate_rate": 0.0,
-      "row_count": 25,
-      "column_count": 8,
+      "row_count": 272,
+      "column_count": 12,
       "passed": true,
       "numeric_columns": [
-        "funding",
-        "revenue",
-        "volunteer_hours",
-        "zip_code"
+        "county_fips",
+        "org_count",
+        "total_revenue",
+        "total_expenses",
+        "total_gov_grants",
+        "total_org_grants",
+        "total_volunteers",
+        "avg_revenue",
+        "avg_expenses",
+        "volunteers_per_org"
       ],
       "join_success_rate": null,
       "failure_reasons": [],
@@ -22,40 +28,49 @@
       "issues": []
     },
     {
-      "dataset_name": "sample_demographics",
-      "quality_score": 100.0,
-      "missing_value_pct": 0.0,
+      "dataset_name": "census_acs_dp03_county",
+      "quality_score": 77.8,
+      "missing_value_pct": 22.22,
       "duplicate_count": 0,
       "duplicate_rate": 0.0,
-      "row_count": 25,
-      "column_count": 5,
-      "passed": true,
+      "row_count": 272,
+      "column_count": 9,
+      "passed": false,
       "numeric_columns": [
-        "zip_code",
-        "median_income",
-        "education_pct",
+        "population_16_plus",
         "unemployment_rate",
-        "population"
+        "median_household_income",
+        "per_capita_income",
+        "poverty_rate_all_people",
+        "county_fips"
       ],
       "join_success_rate": null,
-      "failure_reasons": [],
-      "recommended_corrective_action": "No corrective action required",
-      "issues": []
+      "failure_reasons": [
+        "High missing values: 22.2%"
+      ],
+      "recommended_corrective_action": "Remove duplicates, address missing values, and provide more rows before analysis",
+      "issues": [
+        "High missing values: 22.2%"
+      ]
     },
     {
-      "dataset_name": "sample_volunteer_engagement",
+      "dataset_name": "cdc_places_county",
       "quality_score": 100.0,
       "missing_value_pct": 0.0,
       "duplicate_count": 0,
       "duplicate_rate": 0.0,
-      "row_count": 25,
-      "column_count": 5,
+      "row_count": 272,
+      "column_count": 10,
       "passed": true,
       "numeric_columns": [
-        "zip_code",
-        "volunteer_hours",
-        "retention_rate",
-        "engagement_score"
+        "county_fips",
+        "any_disability_among_adults",
+        "binge_drinking_among_adults",
+        "depression_among_adults",
+        "fair_or_poor_self_rated_health_status_among_adults",
+        "food_insecurity_in_the_past_12_months_among_adults",
+        "housing_insecurity_in_the_past_12_months_among_adults",
+        "obesity_among_adults"
       ],
       "join_success_rate": null,
       "failure_reasons": [],
@@ -64,12 +79,15 @@
     }
   ],
   "accepted": [
-    "sample_nonprofit_funding.csv",
-    "sample_demographics.csv",
-    "sample_volunteer_engagement.csv"
+    "irs_990_county.csv",
+    "cdc_places_county.csv"
   ],
-  "dropped": [],
+  "dropped": [
+    "census_acs_dp03_county.csv"
+  ],
   "join_metrics": {
-    "volunteer_to_demographics": 100.0
+    "irs_to_census": 100.0,
+    "irs_to_cdc": 100.0,
+    "census_to_cdc": 100.0
   }
 }

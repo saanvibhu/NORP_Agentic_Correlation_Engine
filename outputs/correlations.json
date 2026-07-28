@@ -1,1023 +1,3819 @@
 {
-  "mode": "sample",
-  "states": null,
-  "merged_counties": 25,
-  "total_pairs_analyzed": 33,
-  "significant_findings": 33,
+  "mode": "real",
+  "states": [
+    "GA"
+  ],
+  "merged_counties": 159,
+  "total_pairs_analyzed": 171,
+  "significant_findings": 74,
   "minimum_sample_size": 10,
   "significance_threshold": 0.05,
   "minimum_correlation_magnitude": 0.3,
   "top_correlations": [
     {
-      "variable_x": "median_income",
-      "variable_y": "education_pct",
-      "pearson_r": 0.9985,
+      "variable_x": "total_revenue",
+      "variable_y": "total_expenses",
+      "pearson_r": 0.9996,
       "pearson_p": 0.0,
-      "spearman_r": 1.0,
+      "spearman_r": 0.9976,
       "spearman_p": 0.0,
-      "mutual_information": 1.7493,
-      "regression_coef": 0.0007,
-      "regression_r_squared": 0.9971,
-      "sample_size": 25,
+      "mutual_information": 2.8487,
+      "regression_coef": 0.9285,
+      "regression_r_squared": 0.9992,
+      "sample_size": 159,
       "pearson_ci": [
-        0.9966,
-        0.9994
+        0.9994,
+        0.9997
       ],
       "significant": true
     },
     {
-      "variable_x": "median_income",
-      "variable_y": "education_pct",
-      "pearson_r": 0.9985,
-      "pearson_p": 0.0,
-      "spearman_r": 1.0,
-      "spearman_p": 0.0,
-      "mutual_information": 1.7493,
-      "regression_coef": 0.0007,
-      "regression_r_squared": 0.9971,
-      "sample_size": 25,
-      "pearson_ci": [
-        0.9966,
-        0.9994
-      ],
-      "significant": true
-    },
-    {
-      "variable_x": "retention_rate",
-      "variable_y": "engagement_score",
-      "pearson_r": 0.9969,
+      "variable_x": "avg_revenue",
+      "variable_y": "avg_expenses",
+      "pearson_r": 0.998,
       "pearson_p": 0.0,
       "spearman_r": 0.9962,
       "spearman_p": 0.0,
-      "mutual_information": 1.688,
-      "regression_coef": 99.8378,
-      "regression_r_squared": 0.9939,
-      "sample_size": 25,
+      "mutual_information": 2.4794,
+      "regression_coef": 0.9748,
+      "regression_r_squared": 0.9959,
+      "sample_size": 159,
       "pearson_ci": [
-        0.993,
-        0.9987
+        0.9972,
+        0.9985
       ],
       "significant": true
     },
     {
-      "variable_x": "retention_rate",
-      "variable_y": "engagement_score",
-      "pearson_r": 0.9969,
+      "variable_x": "food_insecurity_in_the_past_12_months_among_adults",
+      "variable_y": "housing_insecurity_in_the_past_12_months_among_adults",
+      "pearson_r": 0.9807,
       "pearson_p": 0.0,
-      "spearman_r": 0.9962,
+      "spearman_r": 0.9799,
       "spearman_p": 0.0,
-      "mutual_information": 1.688,
-      "regression_coef": 99.8378,
-      "regression_r_squared": 0.9939,
-      "sample_size": 25,
+      "mutual_information": 1.7288,
+      "regression_coef": 0.6782,
+      "regression_r_squared": 0.9619,
+      "sample_size": 159,
       "pearson_ci": [
-        0.993,
-        0.9987
+        0.9737,
+        0.9859
       ],
       "significant": true
     },
     {
-      "variable_x": "funding",
-      "variable_y": "volunteer_hours",
-      "pearson_r": 0.9961,
+      "variable_x": "org_count",
+      "variable_y": "total_org_grants",
+      "pearson_r": 0.9737,
       "pearson_p": 0.0,
-      "spearman_r": 0.9952,
+      "spearman_r": 0.7514,
       "spearman_p": 0.0,
-      "mutual_information": 1.6429,
-      "regression_coef": 0.0049,
-      "regression_r_squared": 0.9923,
-      "sample_size": 25,
+      "mutual_information": 0.4289,
+      "regression_coef": 0.0867,
+      "regression_r_squared": 0.9481,
+      "sample_size": 159,
       "pearson_ci": [
-        0.9911,
-        0.9983
+        0.9642,
+        0.9807
       ],
       "significant": true
     },
     {
-      "variable_x": "funding",
-      "variable_y": "revenue",
-      "pearson_r": 0.9955,
+      "variable_x": "any_disability_among_adults",
+      "variable_y": "fair_or_poor_self_rated_health_status_among_adults",
+      "pearson_r": 0.9694,
       "pearson_p": 0.0,
-      "spearman_r": 0.9906,
+      "spearman_r": 0.9765,
       "spearman_p": 0.0,
-      "mutual_information": 1.7006,
-      "regression_coef": 1.0899,
-      "regression_r_squared": 0.9911,
-      "sample_size": 25,
+      "mutual_information": 1.5483,
+      "regression_coef": 0.9535,
+      "regression_r_squared": 0.9398,
+      "sample_size": 159,
       "pearson_ci": [
-        0.9897,
-        0.9981
+        0.9584,
+        0.9776
       ],
       "significant": true
     },
     {
-      "variable_x": "revenue",
-      "variable_y": "volunteer_hours",
-      "pearson_r": 0.9912,
+      "variable_x": "total_expenses",
+      "variable_y": "total_gov_grants",
+      "pearson_r": 0.9684,
       "pearson_p": 0.0,
-      "spearman_r": 0.9831,
+      "spearman_r": 0.8064,
       "spearman_p": 0.0,
-      "mutual_information": 1.4448,
-      "regression_coef": 0.0045,
-      "regression_r_squared": 0.9825,
-      "sample_size": 25,
+      "mutual_information": 0.3731,
+      "regression_coef": 0.0686,
+      "regression_r_squared": 0.9379,
+      "sample_size": 159,
       "pearson_ci": [
-        0.9799,
-        0.9962
+        0.957,
+        0.9768
       ],
       "significant": true
     },
     {
-      "variable_x": "median_income",
-      "variable_y": "unemployment_rate",
-      "pearson_r": -0.975,
+      "variable_x": "total_revenue",
+      "variable_y": "total_gov_grants",
+      "pearson_r": 0.9625,
       "pearson_p": 0.0,
-      "spearman_r": -0.9962,
+      "spearman_r": 0.8107,
       "spearman_p": 0.0,
-      "mutual_information": 1.44,
-      "regression_coef": -0.0001,
-      "regression_r_squared": 0.9507,
-      "sample_size": 25,
+      "mutual_information": 0.3513,
+      "regression_coef": 0.0634,
+      "regression_r_squared": 0.9265,
+      "sample_size": 159,
       "pearson_ci": [
-        -0.9891,
-        -0.9433
+        0.9491,
+        0.9725
       ],
       "significant": true
     },
     {
-      "variable_x": "median_income",
-      "variable_y": "unemployment_rate",
-      "pearson_r": -0.975,
+      "variable_x": "org_count",
+      "variable_y": "total_revenue",
+      "pearson_r": 0.9619,
       "pearson_p": 0.0,
-      "spearman_r": -0.9962,
+      "spearman_r": 0.8372,
       "spearman_p": 0.0,
-      "mutual_information": 1.44,
-      "regression_coef": -0.0001,
-      "regression_r_squared": 0.9507,
-      "sample_size": 25,
+      "mutual_information": 0.804,
+      "regression_coef": 11846383.4364,
+      "regression_r_squared": 0.9253,
+      "sample_size": 159,
       "pearson_ci": [
-        -0.9891,
-        -0.9433
+        0.9482,
+        0.972
       ],
       "significant": true
     },
     {
-      "variable_x": "education_pct",
-      "variable_y": "unemployment_rate",
-      "pearson_r": -0.9747,
+      "variable_x": "org_count",
+      "variable_y": "total_expenses",
+      "pearson_r": 0.9586,
       "pearson_p": 0.0,
-      "spearman_r": -0.9962,
+      "spearman_r": 0.8313,
       "spearman_p": 0.0,
-      "mutual_information": 1.5093,
-      "regression_coef": -0.1778,
-      "regression_r_squared": 0.9501,
-      "sample_size": 25,
+      "mutual_information": 0.7881,
+      "regression_coef": 10966654.7712,
+      "regression_r_squared": 0.919,
+      "sample_size": 159,
       "pearson_ci": [
-        -0.989,
-        -0.9427
+        0.9438,
+        0.9696
       ],
       "significant": true
     },
     {
-      "variable_x": "education_pct",
-      "variable_y": "unemployment_rate",
-      "pearson_r": -0.9747,
-      "pearson_p": 0.0,
-      "spearman_r": -0.9962,
-      "spearman_p": 0.0,
-      "mutual_information": 1.5093,
-      "regression_coef": -0.1778,
-      "regression_r_squared": 0.9501,
-      "sample_size": 25,
-      "pearson_ci": [
-        -0.989,
-        -0.9427
-      ],
-      "significant": true
-    },
-    {
-      "variable_x": "unemployment_rate",
-      "variable_y": "population",
-      "pearson_r": 0.9734,
-      "pearson_p": 0.0,
-      "spearman_r": 0.9715,
-      "spearman_p": 0.0,
-      "mutual_information": 1.1815,
-      "regression_coef": 3730.0408,
-      "regression_r_squared": 0.9475,
-      "sample_size": 25,
-      "pearson_ci": [
-        0.9397,
-        0.9884
-      ],
-      "significant": true
-    },
-    {
-      "variable_x": "unemployment_rate",
-      "variable_y": "population",
-      "pearson_r": 0.9734,
-      "pearson_p": 0.0,
-      "spearman_r": 0.9715,
-      "spearman_p": 0.0,
-      "mutual_information": 1.1815,
-      "regression_coef": 3730.0408,
-      "regression_r_squared": 0.9475,
-      "sample_size": 25,
-      "pearson_ci": [
-        0.9397,
-        0.9884
-      ],
-      "significant": true
-    },
-    {
-      "variable_x": "retention_rate",
-      "variable_y": "education_pct",
-      "pearson_r": 0.9589,
-      "pearson_p": 0.0,
-      "spearman_r": 0.9577,
-      "spearman_p": 0.0,
-      "mutual_information": 0.9547,
-      "regression_coef": 89.4131,
-      "regression_r_squared": 0.9195,
-      "sample_size": 25,
-      "pearson_ci": [
-        0.9077,
-        0.982
-      ],
-      "significant": true
-    },
-    {
-      "variable_x": "retention_rate",
-      "variable_y": "median_income",
-      "pearson_r": 0.9546,
-      "pearson_p": 0.0,
-      "spearman_r": 0.9577,
-      "spearman_p": 0.0,
-      "mutual_information": 0.9582,
-      "regression_coef": 131076.7785,
-      "regression_r_squared": 0.9112,
-      "sample_size": 25,
-      "pearson_ci": [
-        0.8982,
-        0.98
-      ],
-      "significant": true
-    },
-    {
-      "variable_x": "engagement_score",
-      "variable_y": "education_pct",
-      "pearson_r": 0.9489,
-      "pearson_p": 0.0,
-      "spearman_r": 0.9469,
-      "spearman_p": 0.0,
-      "mutual_information": 0.8743,
-      "regression_coef": 0.8835,
-      "regression_r_squared": 0.9004,
-      "sample_size": 25,
-      "pearson_ci": [
-        0.886,
-        0.9775
-      ],
-      "significant": true
-    },
-    {
-      "variable_x": "retention_rate",
-      "variable_y": "unemployment_rate",
-      "pearson_r": -0.9451,
-      "pearson_p": 0.0,
-      "spearman_r": -0.9608,
-      "spearman_p": 0.0,
-      "mutual_information": 0.8926,
-      "regression_coef": -16.0709,
-      "regression_r_squared": 0.8932,
-      "sample_size": 25,
-      "pearson_ci": [
-        -0.9758,
-        -0.8777
-      ],
-      "significant": true
-    },
-    {
-      "variable_x": "engagement_score",
-      "variable_y": "median_income",
+      "variable_x": "total_revenue",
+      "variable_y": "total_org_grants",
       "pearson_r": 0.9442,
       "pearson_p": 0.0,
-      "spearman_r": 0.9469,
+      "spearman_r": 0.675,
       "spearman_p": 0.0,
-      "mutual_information": 0.8289,
-      "regression_coef": 1294.6663,
+      "mutual_information": 0.2795,
+      "regression_coef": 0.0,
       "regression_r_squared": 0.8915,
-      "sample_size": 25,
+      "sample_size": 159,
       "pearson_ci": [
-        0.8758,
-        0.9754
+        0.9244,
+        0.9589
       ],
       "significant": true
     },
     {
-      "variable_x": "engagement_score",
-      "variable_y": "unemployment_rate",
-      "pearson_r": -0.9332,
+      "variable_x": "total_expenses",
+      "variable_y": "total_org_grants",
+      "pearson_r": 0.9405,
       "pearson_p": 0.0,
-      "spearman_r": -0.9508,
+      "spearman_r": 0.6704,
       "spearman_p": 0.0,
-      "mutual_information": 0.7924,
-      "regression_coef": -0.1585,
-      "regression_r_squared": 0.8709,
-      "sample_size": 25,
+      "mutual_information": 0.2952,
+      "regression_coef": 0.0,
+      "regression_r_squared": 0.8845,
+      "sample_size": 159,
       "pearson_ci": [
-        -0.9705,
-        -0.8524
+        0.9194,
+        0.9562
       ],
       "significant": true
     },
     {
-      "variable_x": "median_income",
-      "variable_y": "population",
-      "pearson_r": -0.9271,
+      "variable_x": "total_org_grants",
+      "variable_y": "total_volunteers",
+      "pearson_r": 0.9381,
       "pearson_p": 0.0,
-      "spearman_r": -0.9569,
+      "spearman_r": 0.6922,
       "spearman_p": 0.0,
-      "mutual_information": 1.1635,
-      "regression_coef": -0.4399,
-      "regression_r_squared": 0.8595,
-      "sample_size": 25,
+      "mutual_information": 0.2258,
+      "regression_coef": 9359.7563,
+      "regression_r_squared": 0.88,
+      "sample_size": 159,
       "pearson_ci": [
-        -0.9677,
-        -0.8395
+        0.9162,
+        0.9544
+      ],
+      "significant": true
+    },
+    {
+      "variable_x": "fair_or_poor_self_rated_health_status_among_adults",
+      "variable_y": "food_insecurity_in_the_past_12_months_among_adults",
+      "pearson_r": 0.9188,
+      "pearson_p": 0.0,
+      "spearman_r": 0.9235,
+      "spearman_p": 0.0,
+      "mutual_information": 1.0188,
+      "regression_coef": 1.1788,
+      "regression_r_squared": 0.8441,
+      "sample_size": 159,
+      "pearson_ci": [
+        0.8904,
+        0.94
+      ],
+      "significant": true
+    },
+    {
+      "variable_x": "median_household_income",
+      "variable_y": "any_disability_among_adults",
+      "pearson_r": -0.9102,
+      "pearson_p": 0.0,
+      "spearman_r": -0.9062,
+      "spearman_p": 0.0,
+      "mutual_information": 0.9892,
+      "regression_coef": -0.0002,
+      "regression_r_squared": 0.8284,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.9336,
+        -0.8791
+      ],
+      "significant": true
+    },
+    {
+      "variable_x": "org_count",
+      "variable_y": "total_gov_grants",
+      "pearson_r": 0.9084,
+      "pearson_p": 0.0,
+      "spearman_r": 0.8281,
+      "spearman_p": 0.0,
+      "mutual_information": 0.5244,
+      "regression_coef": 736614.667,
+      "regression_r_squared": 0.8251,
+      "sample_size": 159,
+      "pearson_ci": [
+        0.8767,
+        0.9322
+      ],
+      "significant": true
+    },
+    {
+      "variable_x": "total_gov_grants",
+      "variable_y": "total_org_grants",
+      "pearson_r": 0.8943,
+      "pearson_p": 0.0,
+      "spearman_r": 0.6073,
+      "spearman_p": 0.0,
+      "mutual_information": 0.1916,
+      "regression_coef": 0.0,
+      "regression_r_squared": 0.7998,
+      "sample_size": 159,
+      "pearson_ci": [
+        0.8581,
+        0.9217
+      ],
+      "significant": true
+    },
+    {
+      "variable_x": "org_count",
+      "variable_y": "total_volunteers",
+      "pearson_r": 0.8934,
+      "pearson_p": 0.0,
+      "spearman_r": 0.9338,
+      "spearman_p": 0.0,
+      "mutual_information": 0.7006,
+      "regression_coef": 793.2326,
+      "regression_r_squared": 0.7981,
+      "sample_size": 159,
+      "pearson_ci": [
+        0.8569,
+        0.9209
+      ],
+      "significant": true
+    },
+    {
+      "variable_x": "median_household_income",
+      "variable_y": "fair_or_poor_self_rated_health_status_among_adults",
+      "pearson_r": -0.8895,
+      "pearson_p": 0.0,
+      "spearman_r": -0.9113,
+      "spearman_p": 0.0,
+      "mutual_information": 0.9925,
+      "regression_coef": -0.0002,
+      "regression_r_squared": 0.7913,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.9181,
+        -0.8518
+      ],
+      "significant": true
+    },
+    {
+      "variable_x": "org_count",
+      "variable_y": "population_16_plus",
+      "pearson_r": 0.8882,
+      "pearson_p": 0.0,
+      "spearman_r": 0.9307,
+      "spearman_p": 0.0,
+      "mutual_information": 0.9699,
+      "regression_coef": 375.6191,
+      "regression_r_squared": 0.789,
+      "sample_size": 159,
+      "pearson_ci": [
+        0.8501,
+        0.9171
+      ],
+      "significant": true
+    },
+    {
+      "variable_x": "total_revenue",
+      "variable_y": "total_volunteers",
+      "pearson_r": 0.8854,
+      "pearson_p": 0.0,
+      "spearman_r": 0.7717,
+      "spearman_p": 0.0,
+      "mutual_information": 0.3683,
+      "regression_coef": 0.0001,
+      "regression_r_squared": 0.784,
+      "sample_size": 159,
+      "pearson_ci": [
+        0.8464,
+        0.915
       ],
       "significant": true
     }
   ],
   "all_correlations": [
     {
-      "variable_x": "funding",
-      "variable_y": "volunteer_hours",
-      "pearson_r": 0.9961,
+      "variable_x": "total_revenue",
+      "variable_y": "total_expenses",
+      "pearson_r": 0.9996,
       "pearson_p": 0.0,
-      "spearman_r": 0.9952,
+      "spearman_r": 0.9976,
       "spearman_p": 0.0,
-      "mutual_information": 1.6429,
-      "regression_coef": 0.0049,
-      "regression_r_squared": 0.9923,
-      "sample_size": 25,
+      "mutual_information": 2.8487,
+      "regression_coef": 0.9285,
+      "regression_r_squared": 0.9992,
+      "sample_size": 159,
       "pearson_ci": [
-        0.9911,
-        0.9983
+        0.9994,
+        0.9997
       ],
       "significant": true
     },
     {
-      "variable_x": "funding",
-      "variable_y": "revenue",
-      "pearson_r": 0.9955,
-      "pearson_p": 0.0,
-      "spearman_r": 0.9906,
-      "spearman_p": 0.0,
-      "mutual_information": 1.7006,
-      "regression_coef": 1.0899,
-      "regression_r_squared": 0.9911,
-      "sample_size": 25,
-      "pearson_ci": [
-        0.9897,
-        0.9981
-      ],
-      "significant": true
-    },
-    {
-      "variable_x": "revenue",
-      "variable_y": "volunteer_hours",
-      "pearson_r": 0.9912,
-      "pearson_p": 0.0,
-      "spearman_r": 0.9831,
-      "spearman_p": 0.0,
-      "mutual_information": 1.4448,
-      "regression_coef": 0.0045,
-      "regression_r_squared": 0.9825,
-      "sample_size": 25,
-      "pearson_ci": [
-        0.9799,
-        0.9962
-      ],
-      "significant": true
-    },
-    {
-      "variable_x": "median_income",
-      "variable_y": "education_pct",
-      "pearson_r": 0.9985,
-      "pearson_p": 0.0,
-      "spearman_r": 1.0,
-      "spearman_p": 0.0,
-      "mutual_information": 1.7493,
-      "regression_coef": 0.0007,
-      "regression_r_squared": 0.9971,
-      "sample_size": 25,
-      "pearson_ci": [
-        0.9966,
-        0.9994
-      ],
-      "significant": true
-    },
-    {
-      "variable_x": "median_income",
-      "variable_y": "unemployment_rate",
-      "pearson_r": -0.975,
-      "pearson_p": 0.0,
-      "spearman_r": -0.9962,
-      "spearman_p": 0.0,
-      "mutual_information": 1.44,
-      "regression_coef": -0.0001,
-      "regression_r_squared": 0.9507,
-      "sample_size": 25,
-      "pearson_ci": [
-        -0.9891,
-        -0.9433
-      ],
-      "significant": true
-    },
-    {
-      "variable_x": "education_pct",
-      "variable_y": "unemployment_rate",
-      "pearson_r": -0.9747,
-      "pearson_p": 0.0,
-      "spearman_r": -0.9962,
-      "spearman_p": 0.0,
-      "mutual_information": 1.5093,
-      "regression_coef": -0.1778,
-      "regression_r_squared": 0.9501,
-      "sample_size": 25,
-      "pearson_ci": [
-        -0.989,
-        -0.9427
-      ],
-      "significant": true
-    },
-    {
-      "variable_x": "unemployment_rate",
-      "variable_y": "population",
-      "pearson_r": 0.9734,
-      "pearson_p": 0.0,
-      "spearman_r": 0.9715,
-      "spearman_p": 0.0,
-      "mutual_information": 1.1815,
-      "regression_coef": 3730.0408,
-      "regression_r_squared": 0.9475,
-      "sample_size": 25,
-      "pearson_ci": [
-        0.9397,
-        0.9884
-      ],
-      "significant": true
-    },
-    {
-      "variable_x": "median_income",
-      "variable_y": "population",
-      "pearson_r": -0.9271,
-      "pearson_p": 0.0,
-      "spearman_r": -0.9569,
-      "spearman_p": 0.0,
-      "mutual_information": 1.1635,
-      "regression_coef": -0.4399,
-      "regression_r_squared": 0.8595,
-      "sample_size": 25,
-      "pearson_ci": [
-        -0.9677,
-        -0.8395
-      ],
-      "significant": true
-    },
-    {
-      "variable_x": "education_pct",
-      "variable_y": "population",
-      "pearson_r": -0.9257,
-      "pearson_p": 0.0,
-      "spearman_r": -0.9569,
-      "spearman_p": 0.0,
-      "mutual_information": 1.1394,
-      "regression_coef": -646.8923,
-      "regression_r_squared": 0.8569,
-      "sample_size": 25,
-      "pearson_ci": [
-        -0.9671,
-        -0.8366
-      ],
-      "significant": true
-    },
-    {
-      "variable_x": "retention_rate",
-      "variable_y": "engagement_score",
-      "pearson_r": 0.9969,
+      "variable_x": "avg_revenue",
+      "variable_y": "avg_expenses",
+      "pearson_r": 0.998,
       "pearson_p": 0.0,
       "spearman_r": 0.9962,
       "spearman_p": 0.0,
-      "mutual_information": 1.688,
-      "regression_coef": 99.8378,
-      "regression_r_squared": 0.9939,
-      "sample_size": 25,
+      "mutual_information": 2.4794,
+      "regression_coef": 0.9748,
+      "regression_r_squared": 0.9959,
+      "sample_size": 159,
       "pearson_ci": [
-        0.993,
-        0.9987
+        0.9972,
+        0.9985
       ],
       "significant": true
     },
     {
-      "variable_x": "volunteer_hours",
-      "variable_y": "engagement_score",
-      "pearson_r": 0.7985,
-      "pearson_p": 2e-06,
-      "spearman_r": 0.7592,
-      "spearman_p": 1.1e-05,
-      "mutual_information": 0.3216,
-      "regression_coef": 0.0165,
-      "regression_r_squared": 0.6376,
-      "sample_size": 25,
-      "pearson_ci": [
-        0.5893,
-        0.9073
-      ],
-      "significant": true
-    },
-    {
-      "variable_x": "volunteer_hours",
-      "variable_y": "retention_rate",
-      "pearson_r": 0.7937,
-      "pearson_p": 2e-06,
-      "spearman_r": 0.7577,
-      "spearman_p": 1.2e-05,
-      "mutual_information": 0.349,
-      "regression_coef": 0.0002,
-      "regression_r_squared": 0.6299,
-      "sample_size": 25,
-      "pearson_ci": [
-        0.5807,
-        0.905
-      ],
-      "significant": true
-    },
-    {
-      "variable_x": "median_income",
-      "variable_y": "education_pct",
-      "pearson_r": 0.9985,
+      "variable_x": "food_insecurity_in_the_past_12_months_among_adults",
+      "variable_y": "housing_insecurity_in_the_past_12_months_among_adults",
+      "pearson_r": 0.9807,
       "pearson_p": 0.0,
-      "spearman_r": 1.0,
+      "spearman_r": 0.9799,
       "spearman_p": 0.0,
-      "mutual_information": 1.7493,
-      "regression_coef": 0.0007,
-      "regression_r_squared": 0.9971,
-      "sample_size": 25,
+      "mutual_information": 1.7288,
+      "regression_coef": 0.6782,
+      "regression_r_squared": 0.9619,
+      "sample_size": 159,
       "pearson_ci": [
-        0.9966,
-        0.9994
+        0.9737,
+        0.9859
       ],
       "significant": true
     },
     {
-      "variable_x": "retention_rate",
-      "variable_y": "engagement_score",
-      "pearson_r": 0.9969,
+      "variable_x": "org_count",
+      "variable_y": "total_org_grants",
+      "pearson_r": 0.9737,
       "pearson_p": 0.0,
-      "spearman_r": 0.9962,
+      "spearman_r": 0.7514,
       "spearman_p": 0.0,
-      "mutual_information": 1.688,
-      "regression_coef": 99.8378,
-      "regression_r_squared": 0.9939,
-      "sample_size": 25,
+      "mutual_information": 0.4289,
+      "regression_coef": 0.0867,
+      "regression_r_squared": 0.9481,
+      "sample_size": 159,
       "pearson_ci": [
-        0.993,
-        0.9987
+        0.9642,
+        0.9807
       ],
       "significant": true
     },
     {
-      "variable_x": "median_income",
-      "variable_y": "unemployment_rate",
-      "pearson_r": -0.975,
+      "variable_x": "any_disability_among_adults",
+      "variable_y": "fair_or_poor_self_rated_health_status_among_adults",
+      "pearson_r": 0.9694,
       "pearson_p": 0.0,
-      "spearman_r": -0.9962,
+      "spearman_r": 0.9765,
       "spearman_p": 0.0,
-      "mutual_information": 1.44,
-      "regression_coef": -0.0001,
-      "regression_r_squared": 0.9507,
-      "sample_size": 25,
+      "mutual_information": 1.5483,
+      "regression_coef": 0.9535,
+      "regression_r_squared": 0.9398,
+      "sample_size": 159,
       "pearson_ci": [
-        -0.9891,
-        -0.9433
+        0.9584,
+        0.9776
       ],
       "significant": true
     },
     {
-      "variable_x": "education_pct",
-      "variable_y": "unemployment_rate",
-      "pearson_r": -0.9747,
+      "variable_x": "total_expenses",
+      "variable_y": "total_gov_grants",
+      "pearson_r": 0.9684,
       "pearson_p": 0.0,
-      "spearman_r": -0.9962,
+      "spearman_r": 0.8064,
       "spearman_p": 0.0,
-      "mutual_information": 1.5093,
-      "regression_coef": -0.1778,
-      "regression_r_squared": 0.9501,
-      "sample_size": 25,
+      "mutual_information": 0.3731,
+      "regression_coef": 0.0686,
+      "regression_r_squared": 0.9379,
+      "sample_size": 159,
       "pearson_ci": [
-        -0.989,
-        -0.9427
+        0.957,
+        0.9768
       ],
       "significant": true
     },
     {
-      "variable_x": "unemployment_rate",
-      "variable_y": "population",
-      "pearson_r": 0.9734,
+      "variable_x": "total_revenue",
+      "variable_y": "total_gov_grants",
+      "pearson_r": 0.9625,
       "pearson_p": 0.0,
-      "spearman_r": 0.9715,
+      "spearman_r": 0.8107,
       "spearman_p": 0.0,
-      "mutual_information": 1.1815,
-      "regression_coef": 3730.0408,
-      "regression_r_squared": 0.9475,
-      "sample_size": 25,
+      "mutual_information": 0.3513,
+      "regression_coef": 0.0634,
+      "regression_r_squared": 0.9265,
+      "sample_size": 159,
       "pearson_ci": [
-        0.9397,
-        0.9884
+        0.9491,
+        0.9725
       ],
       "significant": true
     },
     {
-      "variable_x": "retention_rate",
-      "variable_y": "education_pct",
-      "pearson_r": 0.9589,
+      "variable_x": "org_count",
+      "variable_y": "total_revenue",
+      "pearson_r": 0.9619,
       "pearson_p": 0.0,
-      "spearman_r": 0.9577,
+      "spearman_r": 0.8372,
       "spearman_p": 0.0,
-      "mutual_information": 0.9547,
-      "regression_coef": 89.4131,
-      "regression_r_squared": 0.9195,
-      "sample_size": 25,
+      "mutual_information": 0.804,
+      "regression_coef": 11846383.4364,
+      "regression_r_squared": 0.9253,
+      "sample_size": 159,
       "pearson_ci": [
-        0.9077,
-        0.982
+        0.9482,
+        0.972
       ],
       "significant": true
     },
     {
-      "variable_x": "retention_rate",
-      "variable_y": "median_income",
-      "pearson_r": 0.9546,
+      "variable_x": "org_count",
+      "variable_y": "total_expenses",
+      "pearson_r": 0.9586,
       "pearson_p": 0.0,
-      "spearman_r": 0.9577,
+      "spearman_r": 0.8313,
       "spearman_p": 0.0,
-      "mutual_information": 0.9582,
-      "regression_coef": 131076.7785,
-      "regression_r_squared": 0.9112,
-      "sample_size": 25,
+      "mutual_information": 0.7881,
+      "regression_coef": 10966654.7712,
+      "regression_r_squared": 0.919,
+      "sample_size": 159,
       "pearson_ci": [
-        0.8982,
-        0.98
+        0.9438,
+        0.9696
       ],
       "significant": true
     },
     {
-      "variable_x": "engagement_score",
-      "variable_y": "education_pct",
-      "pearson_r": 0.9489,
-      "pearson_p": 0.0,
-      "spearman_r": 0.9469,
-      "spearman_p": 0.0,
-      "mutual_information": 0.8743,
-      "regression_coef": 0.8835,
-      "regression_r_squared": 0.9004,
-      "sample_size": 25,
-      "pearson_ci": [
-        0.886,
-        0.9775
-      ],
-      "significant": true
-    },
-    {
-      "variable_x": "retention_rate",
-      "variable_y": "unemployment_rate",
-      "pearson_r": -0.9451,
-      "pearson_p": 0.0,
-      "spearman_r": -0.9608,
-      "spearman_p": 0.0,
-      "mutual_information": 0.8926,
-      "regression_coef": -16.0709,
-      "regression_r_squared": 0.8932,
-      "sample_size": 25,
-      "pearson_ci": [
-        -0.9758,
-        -0.8777
-      ],
-      "significant": true
-    },
-    {
-      "variable_x": "engagement_score",
-      "variable_y": "median_income",
+      "variable_x": "total_revenue",
+      "variable_y": "total_org_grants",
       "pearson_r": 0.9442,
       "pearson_p": 0.0,
-      "spearman_r": 0.9469,
+      "spearman_r": 0.675,
       "spearman_p": 0.0,
-      "mutual_information": 0.8289,
-      "regression_coef": 1294.6663,
+      "mutual_information": 0.2795,
+      "regression_coef": 0.0,
       "regression_r_squared": 0.8915,
-      "sample_size": 25,
+      "sample_size": 159,
       "pearson_ci": [
-        0.8758,
-        0.9754
+        0.9244,
+        0.9589
       ],
       "significant": true
     },
     {
-      "variable_x": "engagement_score",
-      "variable_y": "unemployment_rate",
-      "pearson_r": -0.9332,
+      "variable_x": "total_expenses",
+      "variable_y": "total_org_grants",
+      "pearson_r": 0.9405,
       "pearson_p": 0.0,
-      "spearman_r": -0.9508,
+      "spearman_r": 0.6704,
       "spearman_p": 0.0,
-      "mutual_information": 0.7924,
-      "regression_coef": -0.1585,
-      "regression_r_squared": 0.8709,
-      "sample_size": 25,
+      "mutual_information": 0.2952,
+      "regression_coef": 0.0,
+      "regression_r_squared": 0.8845,
+      "sample_size": 159,
       "pearson_ci": [
-        -0.9705,
-        -0.8524
+        0.9194,
+        0.9562
       ],
       "significant": true
     },
     {
-      "variable_x": "median_income",
-      "variable_y": "population",
-      "pearson_r": -0.9271,
+      "variable_x": "total_org_grants",
+      "variable_y": "total_volunteers",
+      "pearson_r": 0.9381,
       "pearson_p": 0.0,
-      "spearman_r": -0.9569,
+      "spearman_r": 0.6922,
       "spearman_p": 0.0,
-      "mutual_information": 1.1635,
-      "regression_coef": -0.4399,
-      "regression_r_squared": 0.8595,
-      "sample_size": 25,
+      "mutual_information": 0.2258,
+      "regression_coef": 9359.7563,
+      "regression_r_squared": 0.88,
+      "sample_size": 159,
       "pearson_ci": [
-        -0.9677,
-        -0.8395
+        0.9162,
+        0.9544
       ],
       "significant": true
     },
     {
-      "variable_x": "education_pct",
-      "variable_y": "population",
-      "pearson_r": -0.9257,
+      "variable_x": "fair_or_poor_self_rated_health_status_among_adults",
+      "variable_y": "food_insecurity_in_the_past_12_months_among_adults",
+      "pearson_r": 0.9188,
       "pearson_p": 0.0,
-      "spearman_r": -0.9569,
+      "spearman_r": 0.9235,
       "spearman_p": 0.0,
-      "mutual_information": 1.1394,
-      "regression_coef": -646.8923,
-      "regression_r_squared": 0.8569,
-      "sample_size": 25,
+      "mutual_information": 1.0188,
+      "regression_coef": 1.1788,
+      "regression_r_squared": 0.8441,
+      "sample_size": 159,
       "pearson_ci": [
-        -0.9671,
-        -0.8366
+        0.8904,
+        0.94
       ],
       "significant": true
     },
     {
-      "variable_x": "retention_rate",
-      "variable_y": "population",
-      "pearson_r": -0.8786,
+      "variable_x": "median_household_income",
+      "variable_y": "any_disability_among_adults",
+      "pearson_r": -0.9102,
       "pearson_p": 0.0,
       "spearman_r": -0.9062,
       "spearman_p": 0.0,
-      "mutual_information": 0.6812,
-      "regression_coef": -57251.501,
-      "regression_r_squared": 0.772,
-      "sample_size": 25,
+      "mutual_information": 0.9892,
+      "regression_coef": -0.0002,
+      "regression_r_squared": 0.8284,
+      "sample_size": 159,
       "pearson_ci": [
-        -0.9455,
-        -0.7406
+        -0.9336,
+        -0.8791
       ],
       "significant": true
     },
     {
-      "variable_x": "engagement_score",
-      "variable_y": "population",
-      "pearson_r": -0.8655,
+      "variable_x": "org_count",
+      "variable_y": "total_gov_grants",
+      "pearson_r": 0.9084,
       "pearson_p": 0.0,
-      "spearman_r": -0.8938,
+      "spearman_r": 0.8281,
       "spearman_p": 0.0,
-      "mutual_information": 0.628,
-      "regression_coef": -563.1588,
-      "regression_r_squared": 0.7491,
-      "sample_size": 25,
+      "mutual_information": 0.5244,
+      "regression_coef": 736614.667,
+      "regression_r_squared": 0.8251,
+      "sample_size": 159,
       "pearson_ci": [
-        -0.9394,
-        -0.7148
+        0.8767,
+        0.9322
       ],
       "significant": true
     },
     {
-      "variable_x": "volunteer_hours",
-      "variable_y": "engagement_score",
-      "pearson_r": 0.7985,
+      "variable_x": "total_gov_grants",
+      "variable_y": "total_org_grants",
+      "pearson_r": 0.8943,
+      "pearson_p": 0.0,
+      "spearman_r": 0.6073,
+      "spearman_p": 0.0,
+      "mutual_information": 0.1916,
+      "regression_coef": 0.0,
+      "regression_r_squared": 0.7998,
+      "sample_size": 159,
+      "pearson_ci": [
+        0.8581,
+        0.9217
+      ],
+      "significant": true
+    },
+    {
+      "variable_x": "org_count",
+      "variable_y": "total_volunteers",
+      "pearson_r": 0.8934,
+      "pearson_p": 0.0,
+      "spearman_r": 0.9338,
+      "spearman_p": 0.0,
+      "mutual_information": 0.7006,
+      "regression_coef": 793.2326,
+      "regression_r_squared": 0.7981,
+      "sample_size": 159,
+      "pearson_ci": [
+        0.8569,
+        0.9209
+      ],
+      "significant": true
+    },
+    {
+      "variable_x": "median_household_income",
+      "variable_y": "fair_or_poor_self_rated_health_status_among_adults",
+      "pearson_r": -0.8895,
+      "pearson_p": 0.0,
+      "spearman_r": -0.9113,
+      "spearman_p": 0.0,
+      "mutual_information": 0.9925,
+      "regression_coef": -0.0002,
+      "regression_r_squared": 0.7913,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.9181,
+        -0.8518
+      ],
+      "significant": true
+    },
+    {
+      "variable_x": "org_count",
+      "variable_y": "population_16_plus",
+      "pearson_r": 0.8882,
+      "pearson_p": 0.0,
+      "spearman_r": 0.9307,
+      "spearman_p": 0.0,
+      "mutual_information": 0.9699,
+      "regression_coef": 375.6191,
+      "regression_r_squared": 0.789,
+      "sample_size": 159,
+      "pearson_ci": [
+        0.8501,
+        0.9171
+      ],
+      "significant": true
+    },
+    {
+      "variable_x": "total_revenue",
+      "variable_y": "total_volunteers",
+      "pearson_r": 0.8854,
+      "pearson_p": 0.0,
+      "spearman_r": 0.7717,
+      "spearman_p": 0.0,
+      "mutual_information": 0.3683,
+      "regression_coef": 0.0001,
+      "regression_r_squared": 0.784,
+      "sample_size": 159,
+      "pearson_ci": [
+        0.8464,
+        0.915
+      ],
+      "significant": true
+    },
+    {
+      "variable_x": "total_expenses",
+      "variable_y": "total_volunteers",
+      "pearson_r": 0.8843,
+      "pearson_p": 0.0,
+      "spearman_r": 0.7644,
+      "spearman_p": 0.0,
+      "mutual_information": 0.339,
+      "regression_coef": 0.0001,
+      "regression_r_squared": 0.7821,
+      "sample_size": 159,
+      "pearson_ci": [
+        0.845,
+        0.9142
+      ],
+      "significant": true
+    },
+    {
+      "variable_x": "median_household_income",
+      "variable_y": "per_capita_income",
+      "pearson_r": 0.8667,
+      "pearson_p": 0.0,
+      "spearman_r": 0.8698,
+      "spearman_p": 0.0,
+      "mutual_information": 0.7988,
+      "regression_coef": 0.3797,
+      "regression_r_squared": 0.7511,
+      "sample_size": 159,
+      "pearson_ci": [
+        0.8219,
+        0.9008
+      ],
+      "significant": true
+    },
+    {
+      "variable_x": "total_gov_grants",
+      "variable_y": "total_volunteers",
+      "pearson_r": 0.8608,
+      "pearson_p": 0.0,
+      "spearman_r": 0.7701,
+      "spearman_p": 0.0,
+      "mutual_information": 0.3247,
+      "regression_coef": 0.0009,
+      "regression_r_squared": 0.741,
+      "sample_size": 159,
+      "pearson_ci": [
+        0.8143,
+        0.8964
+      ],
+      "significant": true
+    },
+    {
+      "variable_x": "fair_or_poor_self_rated_health_status_among_adults",
+      "variable_y": "housing_insecurity_in_the_past_12_months_among_adults",
+      "pearson_r": 0.8334,
+      "pearson_p": 0.0,
+      "spearman_r": 0.8439,
+      "spearman_p": 0.0,
+      "mutual_information": 0.6794,
+      "regression_coef": 0.7393,
+      "regression_r_squared": 0.6945,
+      "sample_size": 159,
+      "pearson_ci": [
+        0.7787,
+        0.8755
+      ],
+      "significant": true
+    },
+    {
+      "variable_x": "any_disability_among_adults",
+      "variable_y": "food_insecurity_in_the_past_12_months_among_adults",
+      "pearson_r": 0.8278,
+      "pearson_p": 0.0,
+      "spearman_r": 0.8522,
+      "spearman_p": 0.0,
+      "mutual_information": 0.6384,
+      "regression_coef": 1.0447,
+      "regression_r_squared": 0.6852,
+      "sample_size": 159,
+      "pearson_ci": [
+        0.7716,
+        0.8712
+      ],
+      "significant": true
+    },
+    {
+      "variable_x": "per_capita_income",
+      "variable_y": "fair_or_poor_self_rated_health_status_among_adults",
+      "pearson_r": -0.8186,
+      "pearson_p": 0.0,
+      "spearman_r": -0.854,
+      "spearman_p": 0.0,
+      "mutual_information": 0.7047,
+      "regression_coef": -0.0005,
+      "regression_r_squared": 0.6701,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.8641,
+        -0.7598
+      ],
+      "significant": true
+    },
+    {
+      "variable_x": "per_capita_income",
+      "variable_y": "any_disability_among_adults",
+      "pearson_r": -0.8163,
+      "pearson_p": 0.0,
+      "spearman_r": -0.8261,
+      "spearman_p": 0.0,
+      "mutual_information": 0.677,
+      "regression_coef": -0.0005,
+      "regression_r_squared": 0.6663,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.8624,
+        -0.7568
+      ],
+      "significant": true
+    },
+    {
+      "variable_x": "median_household_income",
+      "variable_y": "food_insecurity_in_the_past_12_months_among_adults",
+      "pearson_r": -0.8132,
+      "pearson_p": 0.0,
+      "spearman_r": -0.8532,
+      "spearman_p": 0.0,
+      "mutual_information": 0.7453,
+      "regression_coef": -0.0003,
+      "regression_r_squared": 0.6614,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.86,
+        -0.7529
+      ],
+      "significant": true
+    },
+    {
+      "variable_x": "food_insecurity_in_the_past_12_months_among_adults",
+      "variable_y": "obesity_among_adults",
+      "pearson_r": 0.8041,
+      "pearson_p": 0.0,
+      "spearman_r": 0.8286,
+      "spearman_p": 0.0,
+      "mutual_information": 0.5692,
+      "regression_coef": 0.5362,
+      "regression_r_squared": 0.6466,
+      "sample_size": 159,
+      "pearson_ci": [
+        0.7412,
+        0.853
+      ],
+      "significant": true
+    },
+    {
+      "variable_x": "fair_or_poor_self_rated_health_status_among_adults",
+      "variable_y": "obesity_among_adults",
+      "pearson_r": 0.8031,
+      "pearson_p": 0.0,
+      "spearman_r": 0.8062,
+      "spearman_p": 0.0,
+      "mutual_information": 0.6117,
+      "regression_coef": 0.6871,
+      "regression_r_squared": 0.645,
+      "sample_size": 159,
+      "pearson_ci": [
+        0.74,
+        0.8522
+      ],
+      "significant": true
+    },
+    {
+      "variable_x": "total_revenue",
+      "variable_y": "population_16_plus",
+      "pearson_r": 0.8021,
+      "pearson_p": 0.0,
+      "spearman_r": 0.7558,
+      "spearman_p": 0.0,
+      "mutual_information": 0.3928,
+      "regression_coef": 0.0,
+      "regression_r_squared": 0.6433,
+      "sample_size": 159,
+      "pearson_ci": [
+        0.7386,
+        0.8514
+      ],
+      "significant": true
+    },
+    {
+      "variable_x": "total_expenses",
+      "variable_y": "population_16_plus",
+      "pearson_r": 0.7979,
+      "pearson_p": 0.0,
+      "spearman_r": 0.7506,
+      "spearman_p": 0.0,
+      "mutual_information": 0.3983,
+      "regression_coef": 0.0,
+      "regression_r_squared": 0.6366,
+      "sample_size": 159,
+      "pearson_ci": [
+        0.7333,
+        0.8482
+      ],
+      "significant": true
+    },
+    {
+      "variable_x": "per_capita_income",
+      "variable_y": "food_insecurity_in_the_past_12_months_among_adults",
+      "pearson_r": -0.7935,
+      "pearson_p": 0.0,
+      "spearman_r": -0.8464,
+      "spearman_p": 0.0,
+      "mutual_information": 0.6652,
+      "regression_coef": -0.0006,
+      "regression_r_squared": 0.6297,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.8448,
+        -0.7277
+      ],
+      "significant": true
+    },
+    {
+      "variable_x": "housing_insecurity_in_the_past_12_months_among_adults",
+      "variable_y": "obesity_among_adults",
+      "pearson_r": 0.7832,
+      "pearson_p": 0.0,
+      "spearman_r": 0.8026,
+      "spearman_p": 0.0,
+      "mutual_information": 0.505,
+      "regression_coef": 0.7553,
+      "regression_r_squared": 0.6134,
+      "sample_size": 159,
+      "pearson_ci": [
+        0.7147,
+        0.8369
+      ],
+      "significant": true
+    },
+    {
+      "variable_x": "total_org_grants",
+      "variable_y": "population_16_plus",
+      "pearson_r": 0.7781,
+      "pearson_p": 0.0,
+      "spearman_r": 0.7195,
+      "spearman_p": 0.0,
+      "mutual_information": 0.2487,
+      "regression_coef": 3697.4948,
+      "regression_r_squared": 0.6054,
+      "sample_size": 159,
+      "pearson_ci": [
+        0.7082,
+        0.8329
+      ],
+      "significant": true
+    },
+    {
+      "variable_x": "any_disability_among_adults",
+      "variable_y": "obesity_among_adults",
+      "pearson_r": 0.7533,
+      "pearson_p": 0.0,
+      "spearman_r": 0.749,
+      "spearman_p": 0.0,
+      "mutual_information": 0.4508,
+      "regression_coef": 0.634,
+      "regression_r_squared": 0.5675,
+      "sample_size": 159,
+      "pearson_ci": [
+        0.6771,
+        0.8136
+      ],
+      "significant": true
+    },
+    {
+      "variable_x": "per_capita_income",
+      "variable_y": "housing_insecurity_in_the_past_12_months_among_adults",
+      "pearson_r": -0.7415,
+      "pearson_p": 0.0,
+      "spearman_r": -0.7918,
+      "spearman_p": 0.0,
+      "mutual_information": 0.4426,
+      "regression_coef": -0.0004,
+      "regression_r_squared": 0.5499,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.8043,
+        -0.6623
+      ],
+      "significant": true
+    },
+    {
+      "variable_x": "per_capita_income",
+      "variable_y": "obesity_among_adults",
+      "pearson_r": -0.7408,
+      "pearson_p": 0.0,
+      "spearman_r": -0.7152,
+      "spearman_p": 0.0,
+      "mutual_information": 0.4443,
+      "regression_coef": -0.0004,
+      "regression_r_squared": 0.5488,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.8038,
+        -0.6614
+      ],
+      "significant": true
+    },
+    {
+      "variable_x": "median_household_income",
+      "variable_y": "housing_insecurity_in_the_past_12_months_among_adults",
+      "pearson_r": -0.7309,
+      "pearson_p": 0.0,
+      "spearman_r": -0.773,
+      "spearman_p": 0.0,
+      "mutual_information": 0.4515,
+      "regression_coef": -0.0002,
+      "regression_r_squared": 0.5343,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.796,
+        -0.6491
+      ],
+      "significant": true
+    },
+    {
+      "variable_x": "total_gov_grants",
+      "variable_y": "population_16_plus",
+      "pearson_r": 0.724,
+      "pearson_p": 0.0,
+      "spearman_r": 0.7507,
+      "spearman_p": 0.0,
+      "mutual_information": 0.2401,
+      "regression_coef": 0.0004,
+      "regression_r_squared": 0.5241,
+      "sample_size": 159,
+      "pearson_ci": [
+        0.6405,
+        0.7905
+      ],
+      "significant": true
+    },
+    {
+      "variable_x": "binge_drinking_among_adults",
+      "variable_y": "fair_or_poor_self_rated_health_status_among_adults",
+      "pearson_r": -0.7195,
+      "pearson_p": 0.0,
+      "spearman_r": -0.7184,
+      "spearman_p": 0.0,
+      "mutual_information": 0.3717,
+      "regression_coef": -1.9553,
+      "regression_r_squared": 0.5176,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.787,
+        -0.6349
+      ],
+      "significant": true
+    },
+    {
+      "variable_x": "any_disability_among_adults",
+      "variable_y": "housing_insecurity_in_the_past_12_months_among_adults",
+      "pearson_r": 0.7178,
+      "pearson_p": 0.0,
+      "spearman_r": 0.7513,
+      "spearman_p": 0.0,
+      "mutual_information": 0.4692,
+      "regression_coef": 0.6263,
+      "regression_r_squared": 0.5152,
+      "sample_size": 159,
+      "pearson_ci": [
+        0.6328,
+        0.7856
+      ],
+      "significant": true
+    },
+    {
+      "variable_x": "median_household_income",
+      "variable_y": "obesity_among_adults",
+      "pearson_r": -0.7087,
+      "pearson_p": 0.0,
+      "spearman_r": -0.7136,
+      "spearman_p": 0.0,
+      "mutual_information": 0.3284,
+      "regression_coef": -0.0002,
+      "regression_r_squared": 0.5023,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.7785,
+        -0.6217
+      ],
+      "significant": true
+    },
+    {
+      "variable_x": "any_disability_among_adults",
+      "variable_y": "binge_drinking_among_adults",
+      "pearson_r": -0.6921,
+      "pearson_p": 0.0,
+      "spearman_r": -0.7195,
+      "spearman_p": 0.0,
+      "mutual_information": 0.3635,
+      "regression_coef": -0.2505,
+      "regression_r_squared": 0.479,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.7653,
+        -0.6012
+      ],
+      "significant": true
+    },
+    {
+      "variable_x": "total_volunteers",
+      "variable_y": "population_16_plus",
+      "pearson_r": 0.6518,
+      "pearson_p": 0.0,
+      "spearman_r": 0.8705,
+      "spearman_p": 0.0,
+      "mutual_information": 0.2323,
+      "regression_coef": 0.3104,
+      "regression_r_squared": 0.4249,
+      "sample_size": 159,
+      "pearson_ci": [
+        0.5522,
+        0.7331
+      ],
+      "significant": true
+    },
+    {
+      "variable_x": "binge_drinking_among_adults",
+      "variable_y": "food_insecurity_in_the_past_12_months_among_adults",
+      "pearson_r": -0.6173,
+      "pearson_p": 0.0,
+      "spearman_r": -0.6531,
+      "spearman_p": 0.0,
+      "mutual_information": 0.3174,
+      "regression_coef": -2.1525,
+      "regression_r_squared": 0.3811,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.7052,
+        -0.5107
+      ],
+      "significant": true
+    },
+    {
+      "variable_x": "binge_drinking_among_adults",
+      "variable_y": "obesity_among_adults",
+      "pearson_r": -0.6028,
+      "pearson_p": 0.0,
+      "spearman_r": -0.6322,
+      "spearman_p": 0.0,
+      "mutual_information": 0.2338,
+      "regression_coef": -1.4016,
+      "regression_r_squared": 0.3633,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.6934,
+        -0.4934
+      ],
+      "significant": true
+    },
+    {
+      "variable_x": "binge_drinking_among_adults",
+      "variable_y": "housing_insecurity_in_the_past_12_months_among_adults",
+      "pearson_r": -0.5595,
+      "pearson_p": 0.0,
+      "spearman_r": -0.6109,
+      "spearman_p": 0.0,
+      "mutual_information": 0.3775,
+      "regression_coef": -1.3489,
+      "regression_r_squared": 0.313,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.6578,
+        -0.4423
+      ],
+      "significant": true
+    },
+    {
+      "variable_x": "median_household_income",
+      "variable_y": "binge_drinking_among_adults",
+      "pearson_r": 0.5555,
+      "pearson_p": 0.0,
+      "spearman_r": 0.6099,
+      "spearman_p": 0.0,
+      "mutual_information": 0.1858,
+      "regression_coef": 0.0001,
+      "regression_r_squared": 0.3086,
+      "sample_size": 159,
+      "pearson_ci": [
+        0.4377,
+        0.6546
+      ],
+      "significant": true
+    },
+    {
+      "variable_x": "population_16_plus",
+      "variable_y": "any_disability_among_adults",
+      "pearson_r": -0.5368,
+      "pearson_p": 0.0,
+      "spearman_r": -0.7226,
+      "spearman_p": 0.0,
+      "mutual_information": 0.2759,
+      "regression_coef": -0.0,
+      "regression_r_squared": 0.2881,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.639,
+        -0.4159
+      ],
+      "significant": true
+    },
+    {
+      "variable_x": "population_16_plus",
+      "variable_y": "per_capita_income",
+      "pearson_r": 0.5193,
+      "pearson_p": 0.0,
+      "spearman_r": 0.6322,
+      "spearman_p": 0.0,
+      "mutual_information": 0.2343,
+      "regression_coef": 0.0337,
+      "regression_r_squared": 0.2697,
+      "sample_size": 159,
+      "pearson_ci": [
+        0.3957,
+        0.6245
+      ],
+      "significant": true
+    },
+    {
+      "variable_x": "org_count",
+      "variable_y": "per_capita_income",
+      "pearson_r": 0.4775,
+      "pearson_p": 0.0,
+      "spearman_r": 0.6468,
+      "spearman_p": 0.0,
+      "mutual_information": 0.2,
+      "regression_coef": 13.118,
+      "regression_r_squared": 0.228,
+      "sample_size": 159,
+      "pearson_ci": [
+        0.3477,
+        0.5893
+      ],
+      "significant": true
+    },
+    {
+      "variable_x": "population_16_plus",
+      "variable_y": "median_household_income",
+      "pearson_r": 0.4393,
+      "pearson_p": 0.0,
+      "spearman_r": 0.6316,
+      "spearman_p": 0.0,
+      "mutual_information": 0.1991,
+      "regression_coef": 0.0652,
+      "regression_r_squared": 0.193,
+      "sample_size": 159,
+      "pearson_ci": [
+        0.3045,
+        0.5569
+      ],
+      "significant": true
+    },
+    {
+      "variable_x": "population_16_plus",
+      "variable_y": "depression_among_adults",
+      "pearson_r": -0.4364,
+      "pearson_p": 0.0,
+      "spearman_r": -0.0826,
+      "spearman_p": 0.300641,
+      "mutual_information": 0.0284,
+      "regression_coef": -0.0,
+      "regression_r_squared": 0.1904,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.5544,
+        -0.3012
+      ],
+      "significant": true
+    },
+    {
+      "variable_x": "total_revenue",
+      "variable_y": "per_capita_income",
+      "pearson_r": 0.4311,
+      "pearson_p": 0.0,
+      "spearman_r": 0.4457,
+      "spearman_p": 0.0,
+      "mutual_information": 0.1202,
+      "regression_coef": 0.0,
+      "regression_r_squared": 0.1859,
+      "sample_size": 159,
+      "pearson_ci": [
+        0.2953,
+        0.5499
+      ],
+      "significant": true
+    },
+    {
+      "variable_x": "total_expenses",
+      "variable_y": "per_capita_income",
+      "pearson_r": 0.4263,
+      "pearson_p": 0.0,
+      "spearman_r": 0.4343,
+      "spearman_p": 0.0,
+      "mutual_information": 0.1043,
+      "regression_coef": 0.0,
+      "regression_r_squared": 0.1818,
+      "sample_size": 159,
+      "pearson_ci": [
+        0.2899,
+        0.5458
+      ],
+      "significant": true
+    },
+    {
+      "variable_x": "population_16_plus",
+      "variable_y": "fair_or_poor_self_rated_health_status_among_adults",
+      "pearson_r": -0.4174,
+      "pearson_p": 0.0,
+      "spearman_r": -0.6696,
+      "spearman_p": 0.0,
+      "mutual_information": 0.2367,
+      "regression_coef": -0.0,
+      "regression_r_squared": 0.1742,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.5381,
+        -0.2799
+      ],
+      "significant": true
+    },
+    {
+      "variable_x": "total_org_grants",
+      "variable_y": "per_capita_income",
+      "pearson_r": 0.4116,
+      "pearson_p": 0.0,
+      "spearman_r": 0.4959,
+      "spearman_p": 0.0,
+      "mutual_information": 0.1166,
+      "regression_coef": 127.0611,
+      "regression_r_squared": 0.1694,
+      "sample_size": 159,
+      "pearson_ci": [
+        0.2734,
+        0.5331
+      ],
+      "significant": true
+    },
+    {
+      "variable_x": "org_count",
+      "variable_y": "any_disability_among_adults",
+      "pearson_r": -0.3918,
+      "pearson_p": 0.0,
+      "spearman_r": -0.6671,
+      "spearman_p": 0.0,
+      "mutual_information": 0.2675,
+      "regression_coef": -0.0066,
+      "regression_r_squared": 0.1535,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.516,
+        -0.2515
+      ],
+      "significant": true
+    },
+    {
+      "variable_x": "population_16_plus",
+      "variable_y": "obesity_among_adults",
+      "pearson_r": -0.3808,
+      "pearson_p": 1e-06,
+      "spearman_r": -0.4813,
+      "spearman_p": 0.0,
+      "mutual_information": 0.1394,
+      "regression_coef": -0.0,
+      "regression_r_squared": 0.145,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.5065,
+        -0.2394
+      ],
+      "significant": true
+    },
+    {
+      "variable_x": "binge_drinking_among_adults",
+      "variable_y": "depression_among_adults",
+      "pearson_r": 0.378,
+      "pearson_p": 1e-06,
+      "spearman_r": 0.4079,
+      "spearman_p": 0.0,
+      "mutual_information": 0.1701,
+      "regression_coef": 0.3379,
+      "regression_r_squared": 0.1429,
+      "sample_size": 159,
+      "pearson_ci": [
+        0.2363,
+        0.504
+      ],
+      "significant": true
+    },
+    {
+      "variable_x": "total_gov_grants",
+      "variable_y": "per_capita_income",
+      "pearson_r": 0.3679,
       "pearson_p": 2e-06,
-      "spearman_r": 0.7592,
-      "spearman_p": 1.1e-05,
-      "mutual_information": 0.3216,
-      "regression_coef": 0.0165,
-      "regression_r_squared": 0.6376,
-      "sample_size": 25,
+      "spearman_r": 0.4265,
+      "spearman_p": 0.0,
+      "mutual_information": 0.0636,
+      "regression_coef": 0.0,
+      "regression_r_squared": 0.1354,
+      "sample_size": 159,
       "pearson_ci": [
-        0.5893,
-        0.9073
+        0.2252,
+        0.4952
       ],
       "significant": true
     },
     {
-      "variable_x": "volunteer_hours",
-      "variable_y": "retention_rate",
-      "pearson_r": 0.7937,
+      "variable_x": "per_capita_income",
+      "variable_y": "binge_drinking_among_adults",
+      "pearson_r": 0.3656,
       "pearson_p": 2e-06,
-      "spearman_r": 0.7577,
-      "spearman_p": 1.2e-05,
-      "mutual_information": 0.349,
-      "regression_coef": 0.0002,
-      "regression_r_squared": 0.6299,
-      "sample_size": 25,
+      "spearman_r": 0.4112,
+      "spearman_p": 0.0,
+      "mutual_information": 0.0698,
+      "regression_coef": 0.0001,
+      "regression_r_squared": 0.1337,
+      "sample_size": 159,
       "pearson_ci": [
-        0.5807,
-        0.905
+        0.2227,
+        0.4932
       ],
       "significant": true
     },
     {
-      "variable_x": "volunteer_hours",
-      "variable_y": "education_pct",
-      "pearson_r": 0.6588,
-      "pearson_p": 0.000342,
-      "spearman_r": 0.6092,
-      "spearman_p": 0.001227,
-      "mutual_information": 0.1366,
-      "regression_coef": 0.0127,
-      "regression_r_squared": 0.4341,
-      "sample_size": 25,
+      "variable_x": "org_count",
+      "variable_y": "obesity_among_adults",
+      "pearson_r": -0.3506,
+      "pearson_p": 6e-06,
+      "spearman_r": -0.4674,
+      "spearman_p": 0.0,
+      "mutual_information": 0.0955,
+      "regression_coef": -0.005,
+      "regression_r_squared": 0.1229,
+      "sample_size": 159,
       "pearson_ci": [
-        0.3565,
-        0.8363
+        -0.4801,
+        -0.2062
       ],
       "significant": true
     },
     {
-      "variable_x": "volunteer_hours",
-      "variable_y": "median_income",
-      "pearson_r": 0.646,
-      "pearson_p": 0.000486,
-      "spearman_r": 0.6092,
-      "spearman_p": 0.001227,
-      "mutual_information": 0.146,
-      "regression_coef": 18.3198,
-      "regression_r_squared": 0.4173,
-      "sample_size": 25,
+      "variable_x": "org_count",
+      "variable_y": "depression_among_adults",
+      "pearson_r": -0.3492,
+      "pearson_p": 6e-06,
+      "spearman_r": -0.1446,
+      "spearman_p": 0.06904,
+      "mutual_information": 0.0156,
+      "regression_coef": -0.0019,
+      "regression_r_squared": 0.122,
+      "sample_size": 159,
       "pearson_ci": [
-        0.3368,
-        0.8294
+        -0.4788,
+        -0.2047
       ],
       "significant": true
     },
     {
-      "variable_x": "volunteer_hours",
-      "variable_y": "unemployment_rate",
-      "pearson_r": -0.5911,
-      "pearson_p": 0.001862,
-      "spearman_r": -0.6008,
-      "spearman_p": 0.001495,
-      "mutual_information": 0.1792,
-      "regression_coef": -0.0021,
-      "regression_r_squared": 0.3494,
-      "sample_size": 25,
+      "variable_x": "total_volunteers",
+      "variable_y": "per_capita_income",
+      "pearson_r": 0.3439,
+      "pearson_p": 9e-06,
+      "spearman_r": 0.6231,
+      "spearman_p": 0.0,
+      "mutual_information": 0.0944,
+      "regression_coef": 0.0106,
+      "regression_r_squared": 0.1183,
+      "sample_size": 159,
       "pearson_ci": [
-        -0.7995,
-        -0.2557
+        0.1989,
+        0.4741
       ],
       "significant": true
     },
     {
-      "variable_x": "volunteer_hours",
-      "variable_y": "population",
-      "pearson_r": -0.4787,
-      "pearson_p": 0.015485,
-      "spearman_r": -0.4892,
-      "spearman_p": 0.013066,
-      "mutual_information": 0.1331,
-      "regression_coef": -6.4422,
-      "regression_r_squared": 0.2292,
-      "sample_size": 25,
+      "variable_x": "total_volunteers",
+      "variable_y": "volunteers_per_org",
+      "pearson_r": 0.3397,
+      "pearson_p": 1.2e-05,
+      "spearman_r": 0.9612,
+      "spearman_p": 0.0,
+      "mutual_information": 0.8704,
+      "regression_coef": 0.0021,
+      "regression_r_squared": 0.1154,
+      "sample_size": 159,
       "pearson_ci": [
-        -0.7348,
-        -0.1031
+        0.1944,
+        0.4705
       ],
       "significant": true
+    },
+    {
+      "variable_x": "total_revenue",
+      "variable_y": "any_disability_among_adults",
+      "pearson_r": -0.3296,
+      "pearson_p": 2.2e-05,
+      "spearman_r": -0.4837,
+      "spearman_p": 0.0,
+      "mutual_information": 0.097,
+      "regression_coef": -0.0,
+      "regression_r_squared": 0.1086,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.4616,
+        -0.1834
+      ],
+      "significant": true
+    },
+    {
+      "variable_x": "total_expenses",
+      "variable_y": "any_disability_among_adults",
+      "pearson_r": -0.3265,
+      "pearson_p": 2.7e-05,
+      "spearman_r": -0.4719,
+      "spearman_p": 0.0,
+      "mutual_information": 0.0922,
+      "regression_coef": -0.0,
+      "regression_r_squared": 0.1066,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.4589,
+        -0.18
+      ],
+      "significant": true
+    },
+    {
+      "variable_x": "total_revenue",
+      "variable_y": "obesity_among_adults",
+      "pearson_r": -0.3226,
+      "pearson_p": 3.4e-05,
+      "spearman_r": -0.3297,
+      "spearman_p": 2.2e-05,
+      "mutual_information": 0.0548,
+      "regression_coef": -0.0,
+      "regression_r_squared": 0.1041,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.4554,
+        -0.1758
+      ],
+      "significant": true
+    },
+    {
+      "variable_x": "total_expenses",
+      "variable_y": "obesity_among_adults",
+      "pearson_r": -0.3186,
+      "pearson_p": 4.3e-05,
+      "spearman_r": -0.3157,
+      "spearman_p": 5e-05,
+      "mutual_information": 0.0304,
+      "regression_coef": -0.0,
+      "regression_r_squared": 0.1015,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.4519,
+        -0.1715
+      ],
+      "significant": true
+    },
+    {
+      "variable_x": "org_count",
+      "variable_y": "fair_or_poor_self_rated_health_status_among_adults",
+      "pearson_r": -0.3044,
+      "pearson_p": 9.6e-05,
+      "spearman_r": -0.6234,
+      "spearman_p": 0.0,
+      "mutual_information": 0.183,
+      "regression_coef": -0.005,
+      "regression_r_squared": 0.0927,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.4392,
+        -0.1561
+      ],
+      "significant": true
+    },
+    {
+      "variable_x": "total_revenue",
+      "variable_y": "depression_among_adults",
+      "pearson_r": -0.3008,
+      "pearson_p": 0.000117,
+      "spearman_r": -0.1418,
+      "spearman_p": 0.074632,
+      "mutual_information": 0.0,
+      "regression_coef": -0.0,
+      "regression_r_squared": 0.0905,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.436,
+        -0.1523
+      ],
+      "significant": true
+    },
+    {
+      "variable_x": "org_count",
+      "variable_y": "median_household_income",
+      "pearson_r": 0.3003,
+      "pearson_p": 0.00012,
+      "spearman_r": 0.5748,
+      "spearman_p": 0.0,
+      "mutual_information": 0.2005,
+      "regression_coef": 18.8355,
+      "regression_r_squared": 0.0902,
+      "sample_size": 159,
+      "pearson_ci": [
+        0.1518,
+        0.4356
+      ],
+      "significant": true
+    },
+    {
+      "variable_x": "total_expenses",
+      "variable_y": "depression_among_adults",
+      "pearson_r": -0.2996,
+      "pearson_p": 0.000124,
+      "spearman_r": -0.1403,
+      "spearman_p": 0.077844,
+      "mutual_information": 0.0,
+      "regression_coef": -0.0,
+      "regression_r_squared": 0.0898,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.435,
+        -0.151
+      ],
+      "significant": "False"
+    },
+    {
+      "variable_x": "total_org_grants",
+      "variable_y": "obesity_among_adults",
+      "pearson_r": -0.2974,
+      "pearson_p": 0.000141,
+      "spearman_r": -0.3655,
+      "spearman_p": 2e-06,
+      "mutual_information": 0.0237,
+      "regression_coef": -0.0473,
+      "regression_r_squared": 0.0884,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.433,
+        -0.1486
+      ],
+      "significant": "False"
+    },
+    {
+      "variable_x": "total_org_grants",
+      "variable_y": "any_disability_among_adults",
+      "pearson_r": -0.2967,
+      "pearson_p": 0.000146,
+      "spearman_r": -0.5344,
+      "spearman_p": 0.0,
+      "mutual_information": 0.1666,
+      "regression_coef": -0.0561,
+      "regression_r_squared": 0.088,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.4324,
+        -0.1479
+      ],
+      "significant": "False"
+    },
+    {
+      "variable_x": "total_org_grants",
+      "variable_y": "depression_among_adults",
+      "pearson_r": -0.2847,
+      "pearson_p": 0.000275,
+      "spearman_r": -0.248,
+      "spearman_p": 0.001621,
+      "mutual_information": 0.0057,
+      "regression_coef": -0.0174,
+      "regression_r_squared": 0.0811,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.4217,
+        -0.1351
+      ],
+      "significant": "False"
+    },
+    {
+      "variable_x": "total_gov_grants",
+      "variable_y": "any_disability_among_adults",
+      "pearson_r": -0.2815,
+      "pearson_p": 0.000324,
+      "spearman_r": -0.4528,
+      "spearman_p": 0.0,
+      "mutual_information": 0.0491,
+      "regression_coef": -0.0,
+      "regression_r_squared": 0.0793,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.4188,
+        -0.1317
+      ],
+      "significant": "False"
+    },
+    {
+      "variable_x": "total_gov_grants",
+      "variable_y": "obesity_among_adults",
+      "pearson_r": -0.2778,
+      "pearson_p": 0.000391,
+      "spearman_r": -0.2807,
+      "spearman_p": 0.000339,
+      "mutual_information": 0.0158,
+      "regression_coef": -0.0,
+      "regression_r_squared": 0.0772,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.4155,
+        -0.1277
+      ],
+      "significant": "False"
+    },
+    {
+      "variable_x": "total_gov_grants",
+      "variable_y": "depression_among_adults",
+      "pearson_r": -0.2702,
+      "pearson_p": 0.000572,
+      "spearman_r": -0.1601,
+      "spearman_p": 0.043787,
+      "mutual_information": 0.0,
+      "regression_coef": -0.0,
+      "regression_r_squared": 0.073,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.4087,
+        -0.1196
+      ],
+      "significant": "False"
+    },
+    {
+      "variable_x": "per_capita_income",
+      "variable_y": "depression_among_adults",
+      "pearson_r": -0.2669,
+      "pearson_p": 0.000671,
+      "spearman_r": -0.1197,
+      "spearman_p": 0.132894,
+      "mutual_information": 0.1455,
+      "regression_coef": -0.0001,
+      "regression_r_squared": 0.0713,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.4057,
+        -0.1161
+      ],
+      "significant": "False"
+    },
+    {
+      "variable_x": "total_volunteers",
+      "variable_y": "depression_among_adults",
+      "pearson_r": -0.2532,
+      "pearson_p": 0.001284,
+      "spearman_r": -0.159,
+      "spearman_p": 0.045314,
+      "mutual_information": 0.0439,
+      "regression_coef": -0.0,
+      "regression_r_squared": 0.0641,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.3933,
+        -0.1015
+      ],
+      "significant": "False"
+    },
+    {
+      "variable_x": "total_revenue",
+      "variable_y": "fair_or_poor_self_rated_health_status_among_adults",
+      "pearson_r": -0.2514,
+      "pearson_p": 0.001391,
+      "spearman_r": -0.4385,
+      "spearman_p": 0.0,
+      "mutual_information": 0.0261,
+      "regression_coef": -0.0,
+      "regression_r_squared": 0.0632,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.3917,
+        -0.0997
+      ],
+      "significant": "False"
+    },
+    {
+      "variable_x": "total_expenses",
+      "variable_y": "fair_or_poor_self_rated_health_status_among_adults",
+      "pearson_r": -0.2481,
+      "pearson_p": 0.001616,
+      "spearman_r": -0.4246,
+      "spearman_p": 0.0,
+      "mutual_information": 0.0283,
+      "regression_coef": -0.0,
+      "regression_r_squared": 0.0615,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.3887,
+        -0.0961
+      ],
+      "significant": "False"
+    },
+    {
+      "variable_x": "population_16_plus",
+      "variable_y": "food_insecurity_in_the_past_12_months_among_adults",
+      "pearson_r": -0.2443,
+      "pearson_p": 0.001917,
+      "spearman_r": -0.4921,
+      "spearman_p": 0.0,
+      "mutual_information": 0.0603,
+      "regression_coef": -0.0,
+      "regression_r_squared": 0.0597,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.3853,
+        -0.0921
+      ],
+      "significant": "False"
+    },
+    {
+      "variable_x": "total_volunteers",
+      "variable_y": "obesity_among_adults",
+      "pearson_r": -0.2414,
+      "pearson_p": 0.002171,
+      "spearman_r": -0.4569,
+      "spearman_p": 0.0,
+      "mutual_information": 0.0266,
+      "regression_coef": -0.0,
+      "regression_r_squared": 0.0583,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.3827,
+        -0.0891
+      ],
+      "significant": "False"
+    },
+    {
+      "variable_x": "depression_among_adults",
+      "variable_y": "housing_insecurity_in_the_past_12_months_among_adults",
+      "pearson_r": -0.2403,
+      "pearson_p": 0.002278,
+      "spearman_r": -0.2464,
+      "spearman_p": 0.001739,
+      "mutual_information": 0.011,
+      "regression_coef": -0.6482,
+      "regression_r_squared": 0.0578,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.3817,
+        -0.088
+      ],
+      "significant": "False"
+    },
+    {
+      "variable_x": "total_revenue",
+      "variable_y": "median_household_income",
+      "pearson_r": 0.2363,
+      "pearson_p": 0.002709,
+      "spearman_r": 0.3924,
+      "spearman_p": 0.0,
+      "mutual_information": 0.0892,
+      "regression_coef": 0.0,
+      "regression_r_squared": 0.0558,
+      "sample_size": 159,
+      "pearson_ci": [
+        0.0838,
+        0.3781
+      ],
+      "significant": "False"
+    },
+    {
+      "variable_x": "total_expenses",
+      "variable_y": "median_household_income",
+      "pearson_r": 0.2318,
+      "pearson_p": 0.003286,
+      "spearman_r": 0.3771,
+      "spearman_p": 1e-06,
+      "mutual_information": 0.078,
+      "regression_coef": 0.0,
+      "regression_r_squared": 0.0537,
+      "sample_size": 159,
+      "pearson_ci": [
+        0.079,
+        0.3739
+      ],
+      "significant": "False"
+    },
+    {
+      "variable_x": "total_volunteers",
+      "variable_y": "any_disability_among_adults",
+      "pearson_r": -0.2295,
+      "pearson_p": 0.003611,
+      "spearman_r": -0.6266,
+      "spearman_p": 0.0,
+      "mutual_information": 0.0833,
+      "regression_coef": -0.0,
+      "regression_r_squared": 0.0527,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.3719,
+        -0.0766
+      ],
+      "significant": "False"
+    },
+    {
+      "variable_x": "total_org_grants",
+      "variable_y": "fair_or_poor_self_rated_health_status_among_adults",
+      "pearson_r": -0.2289,
+      "pearson_p": 0.003703,
+      "spearman_r": -0.475,
+      "spearman_p": 0.0,
+      "mutual_information": 0.1155,
+      "regression_coef": -0.0425,
+      "regression_r_squared": 0.0524,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.3713,
+        -0.076
+      ],
+      "significant": "False"
+    },
+    {
+      "variable_x": "total_org_grants",
+      "variable_y": "median_household_income",
+      "pearson_r": 0.2225,
+      "pearson_p": 0.004824,
+      "spearman_r": 0.4504,
+      "spearman_p": 0.0,
+      "mutual_information": 0.0845,
+      "regression_coef": 156.7792,
+      "regression_r_squared": 0.0495,
+      "sample_size": 159,
+      "pearson_ci": [
+        0.0692,
+        0.3655
+      ],
+      "significant": "False"
+    },
+    {
+      "variable_x": "median_household_income",
+      "variable_y": "depression_among_adults",
+      "pearson_r": -0.2159,
+      "pearson_p": 0.006282,
+      "spearman_r": -0.0724,
+      "spearman_p": 0.364199,
+      "mutual_information": 0.1469,
+      "regression_coef": -0.0,
+      "regression_r_squared": 0.0466,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.3594,
+        -0.0623
+      ],
+      "significant": "False"
+    },
+    {
+      "variable_x": "total_gov_grants",
+      "variable_y": "fair_or_poor_self_rated_health_status_among_adults",
+      "pearson_r": -0.2067,
+      "pearson_p": 0.008953,
+      "spearman_r": -0.4063,
+      "spearman_p": 0.0,
+      "mutual_information": 0.023,
+      "regression_coef": -0.0,
+      "regression_r_squared": 0.0427,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.351,
+        -0.0527
+      ],
+      "significant": "False"
+    },
+    {
+      "variable_x": "org_count",
+      "variable_y": "food_insecurity_in_the_past_12_months_among_adults",
+      "pearson_r": -0.1769,
+      "pearson_p": 0.025705,
+      "spearman_r": -0.4645,
+      "spearman_p": 0.0,
+      "mutual_information": 0.0633,
+      "regression_coef": -0.0038,
+      "regression_r_squared": 0.0313,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.3236,
+        -0.0219
+      ],
+      "significant": "False"
+    },
+    {
+      "variable_x": "total_volunteers",
+      "variable_y": "fair_or_poor_self_rated_health_status_among_adults",
+      "pearson_r": -0.1762,
+      "pearson_p": 0.026277,
+      "spearman_r": -0.5926,
+      "spearman_p": 0.0,
+      "mutual_information": 0.0587,
+      "regression_coef": -0.0,
+      "regression_r_squared": 0.0311,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.323,
+        -0.0212
+      ],
+      "significant": "False"
+    },
+    {
+      "variable_x": "population_16_plus",
+      "variable_y": "binge_drinking_among_adults",
+      "pearson_r": 0.1741,
+      "pearson_p": 0.028211,
+      "spearman_r": 0.4632,
+      "spearman_p": 0.0,
+      "mutual_information": 0.1036,
+      "regression_coef": 0.0,
+      "regression_r_squared": 0.0303,
+      "sample_size": 159,
+      "pearson_ci": [
+        0.0189,
+        0.321
+      ],
+      "significant": "False"
+    },
+    {
+      "variable_x": "total_expenses",
+      "variable_y": "avg_revenue",
+      "pearson_r": 0.1733,
+      "pearson_p": 0.028933,
+      "spearman_r": 0.8588,
+      "spearman_p": 0.0,
+      "mutual_information": 0.5489,
+      "regression_coef": 0.0005,
+      "regression_r_squared": 0.03,
+      "sample_size": 159,
+      "pearson_ci": [
+        0.0181,
+        0.3203
+      ],
+      "significant": "False"
+    },
+    {
+      "variable_x": "total_revenue",
+      "variable_y": "avg_revenue",
+      "pearson_r": 0.1715,
+      "pearson_p": 0.03061,
+      "spearman_r": 0.8554,
+      "spearman_p": 0.0,
+      "mutual_information": 0.5425,
+      "regression_coef": 0.0004,
+      "regression_r_squared": 0.0294,
+      "sample_size": 159,
+      "pearson_ci": [
+        0.0163,
+        0.3187
+      ],
+      "significant": "False"
+    },
+    {
+      "variable_x": "total_gov_grants",
+      "variable_y": "median_household_income",
+      "pearson_r": 0.1706,
+      "pearson_p": 0.031516,
+      "spearman_r": 0.3688,
+      "spearman_p": 2e-06,
+      "mutual_information": 0.0479,
+      "regression_coef": 0.0,
+      "regression_r_squared": 0.0291,
+      "sample_size": 159,
+      "pearson_ci": [
+        0.0154,
+        0.3178
+      ],
+      "significant": "False"
+    },
+    {
+      "variable_x": "total_expenses",
+      "variable_y": "avg_expenses",
+      "pearson_r": 0.1626,
+      "pearson_p": 0.040541,
+      "spearman_r": 0.8496,
+      "spearman_p": 0.0,
+      "mutual_information": 0.5648,
+      "regression_coef": 0.0004,
+      "regression_r_squared": 0.0264,
+      "sample_size": 159,
+      "pearson_ci": [
+        0.0072,
+        0.3104
+      ],
+      "significant": "False"
+    },
+    {
+      "variable_x": "total_volunteers",
+      "variable_y": "median_household_income",
+      "pearson_r": 0.161,
+      "pearson_p": 0.042688,
+      "spearman_r": 0.5478,
+      "spearman_p": 0.0,
+      "mutual_information": 0.046,
+      "regression_coef": 0.0114,
+      "regression_r_squared": 0.0259,
+      "sample_size": 159,
+      "pearson_ci": [
+        0.0054,
+        0.3089
+      ],
+      "significant": "False"
+    },
+    {
+      "variable_x": "total_revenue",
+      "variable_y": "avg_expenses",
+      "pearson_r": 0.1602,
+      "pearson_p": 0.043642,
+      "spearman_r": 0.8422,
+      "spearman_p": 0.0,
+      "mutual_information": 0.559,
+      "regression_coef": 0.0004,
+      "regression_r_squared": 0.0257,
+      "sample_size": 159,
+      "pearson_ci": [
+        0.0047,
+        0.3082
+      ],
+      "significant": "False"
+    },
+    {
+      "variable_x": "any_disability_among_adults",
+      "variable_y": "depression_among_adults",
+      "pearson_r": 0.1547,
+      "pearson_p": 0.051533,
+      "spearman_r": 0.0276,
+      "spearman_p": 0.729854,
+      "mutual_information": 0.0591,
+      "regression_coef": 0.0501,
+      "regression_r_squared": 0.0239,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.001,
+        0.303
+      ],
+      "significant": "False"
+    },
+    {
+      "variable_x": "depression_among_adults",
+      "variable_y": "food_insecurity_in_the_past_12_months_among_adults",
+      "pearson_r": -0.1518,
+      "pearson_p": 0.056119,
+      "spearman_r": -0.1682,
+      "spearman_p": 0.034062,
+      "mutual_information": 0.1035,
+      "regression_coef": -0.5921,
+      "regression_r_squared": 0.023,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.3004,
+        0.0039
+      ],
+      "significant": "False"
+    },
+    {
+      "variable_x": "population_16_plus",
+      "variable_y": "housing_insecurity_in_the_past_12_months_among_adults",
+      "pearson_r": -0.1512,
+      "pearson_p": 0.057188,
+      "spearman_r": -0.3893,
+      "spearman_p": 0.0,
+      "mutual_information": 0.0177,
+      "regression_coef": -0.0,
+      "regression_r_squared": 0.0228,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.2997,
+        0.0046
+      ],
+      "significant": "False"
+    },
+    {
+      "variable_x": "total_revenue",
+      "variable_y": "food_insecurity_in_the_past_12_months_among_adults",
+      "pearson_r": -0.1416,
+      "pearson_p": 0.074962,
+      "spearman_r": -0.2974,
+      "spearman_p": 0.000141,
+      "mutual_information": 0.0,
+      "regression_coef": -0.0,
+      "regression_r_squared": 0.0201,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.2909,
+        0.0143
+      ],
+      "significant": "False"
+    },
+    {
+      "variable_x": "org_count",
+      "variable_y": "binge_drinking_among_adults",
+      "pearson_r": 0.14,
+      "pearson_p": 0.078324,
+      "spearman_r": 0.3231,
+      "spearman_p": 3.3e-05,
+      "mutual_information": 0.0545,
+      "regression_coef": 0.0009,
+      "regression_r_squared": 0.0196,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.016,
+        0.2894
+      ],
+      "significant": "False"
+    },
+    {
+      "variable_x": "total_expenses",
+      "variable_y": "food_insecurity_in_the_past_12_months_among_adults",
+      "pearson_r": -0.1384,
+      "pearson_p": 0.082009,
+      "spearman_r": -0.2828,
+      "spearman_p": 0.000304,
+      "mutual_information": 0.0,
+      "regression_coef": -0.0,
+      "regression_r_squared": 0.0191,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.2878,
+        0.0177
+      ],
+      "significant": "False"
+    },
+    {
+      "variable_x": "total_gov_grants",
+      "variable_y": "avg_revenue",
+      "pearson_r": 0.1358,
+      "pearson_p": 0.087851,
+      "spearman_r": 0.5786,
+      "spearman_p": 0.0,
+      "mutual_information": 0.2812,
+      "regression_coef": 0.0051,
+      "regression_r_squared": 0.0184,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.0203,
+        0.2854
+      ],
+      "significant": "False"
+    },
+    {
+      "variable_x": "total_org_grants",
+      "variable_y": "food_insecurity_in_the_past_12_months_among_adults",
+      "pearson_r": -0.1286,
+      "pearson_p": 0.106148,
+      "spearman_r": -0.3051,
+      "spearman_p": 9.2e-05,
+      "mutual_information": 0.0146,
+      "regression_coef": -0.0307,
+      "regression_r_squared": 0.0165,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.2787,
+        0.0276
+      ],
+      "significant": "False"
+    },
+    {
+      "variable_x": "total_gov_grants",
+      "variable_y": "avg_expenses",
+      "pearson_r": 0.1277,
+      "pearson_p": 0.108716,
+      "spearman_r": 0.5666,
+      "spearman_p": 0.0,
+      "mutual_information": 0.2937,
+      "regression_coef": 0.0047,
+      "regression_r_squared": 0.0163,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.0285,
+        0.2778
+      ],
+      "significant": "False"
+    },
+    {
+      "variable_x": "total_revenue",
+      "variable_y": "binge_drinking_among_adults",
+      "pearson_r": 0.1241,
+      "pearson_p": 0.119042,
+      "spearman_r": 0.2083,
+      "spearman_p": 0.008403,
+      "mutual_information": 0.0,
+      "regression_coef": 0.0,
+      "regression_r_squared": 0.0154,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.0321,
+        0.2745
+      ],
+      "significant": "False"
+    },
+    {
+      "variable_x": "total_expenses",
+      "variable_y": "binge_drinking_among_adults",
+      "pearson_r": 0.123,
+      "pearson_p": 0.122315,
+      "spearman_r": 0.2003,
+      "spearman_p": 0.011345,
+      "mutual_information": 0.0,
+      "regression_coef": 0.0,
+      "regression_r_squared": 0.0151,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.0332,
+        0.2735
+      ],
+      "significant": "False"
+    },
+    {
+      "variable_x": "org_count",
+      "variable_y": "avg_revenue",
+      "pearson_r": 0.1212,
+      "pearson_p": 0.127972,
+      "spearman_r": 0.4809,
+      "spearman_p": 0.0,
+      "mutual_information": 0.3712,
+      "regression_coef": 3697.209,
+      "regression_r_squared": 0.0147,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.0351,
+        0.2717
+      ],
+      "significant": "False"
+    },
+    {
+      "variable_x": "total_org_grants",
+      "variable_y": "binge_drinking_among_adults",
+      "pearson_r": 0.1173,
+      "pearson_p": 0.141028,
+      "spearman_r": 0.2518,
+      "spearman_p": 0.001369,
+      "mutual_information": 0.0165,
+      "regression_coef": 0.008,
+      "regression_r_squared": 0.0137,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.0391,
+        0.268
+      ],
+      "significant": "False"
+    },
+    {
+      "variable_x": "avg_revenue",
+      "variable_y": "population_16_plus",
+      "pearson_r": 0.1159,
+      "pearson_p": 0.145858,
+      "spearman_r": 0.4099,
+      "spearman_p": 0.0,
+      "mutual_information": 0.2408,
+      "regression_coef": 0.0016,
+      "regression_r_squared": 0.0134,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.0405,
+        0.2667
+      ],
+      "significant": "False"
+    },
+    {
+      "variable_x": "org_count",
+      "variable_y": "housing_insecurity_in_the_past_12_months_among_adults",
+      "pearson_r": -0.1155,
+      "pearson_p": 0.1473,
+      "spearman_r": -0.371,
+      "spearman_p": 1e-06,
+      "mutual_information": 0.0871,
+      "regression_coef": -0.0017,
+      "regression_r_squared": 0.0133,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.2663,
+        0.0409
+      ],
+      "significant": "False"
+    },
+    {
+      "variable_x": "total_volunteers",
+      "variable_y": "avg_revenue",
+      "pearson_r": 0.1146,
+      "pearson_p": 0.150489,
+      "spearman_r": 0.4379,
+      "spearman_p": 0.0,
+      "mutual_information": 0.1668,
+      "regression_coef": 3.9347,
+      "regression_r_squared": 0.0131,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.0418,
+        0.2655
+      ],
+      "significant": "False"
+    },
+    {
+      "variable_x": "org_count",
+      "variable_y": "avg_expenses",
+      "pearson_r": 0.1093,
+      "pearson_p": 0.170397,
+      "spearman_r": 0.464,
+      "spearman_p": 0.0,
+      "mutual_information": 0.3433,
+      "regression_coef": 3254.8018,
+      "regression_r_squared": 0.0119,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.0472,
+        0.2605
+      ],
+      "significant": "False"
+    },
+    {
+      "variable_x": "total_volunteers",
+      "variable_y": "avg_expenses",
+      "pearson_r": 0.1091,
+      "pearson_p": 0.170947,
+      "spearman_r": 0.4199,
+      "spearman_p": 0.0,
+      "mutual_information": 0.24,
+      "regression_coef": 3.6609,
+      "regression_r_squared": 0.0119,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.0473,
+        0.2603
+      ],
+      "significant": "False"
+    },
+    {
+      "variable_x": "total_gov_grants",
+      "variable_y": "binge_drinking_among_adults",
+      "pearson_r": 0.1071,
+      "pearson_p": 0.179141,
+      "spearman_r": 0.196,
+      "spearman_p": 0.0133,
+      "mutual_information": 0.0,
+      "regression_coef": 0.0,
+      "regression_r_squared": 0.0115,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.0494,
+        0.2584
+      ],
+      "significant": "False"
+    },
+    {
+      "variable_x": "total_org_grants",
+      "variable_y": "avg_revenue",
+      "pearson_r": 0.1068,
+      "pearson_p": 0.180426,
+      "spearman_r": 0.3955,
+      "spearman_p": 0.0,
+      "mutual_information": 0.0077,
+      "regression_coef": 36589.4707,
+      "regression_r_squared": 0.0114,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.0497,
+        0.2581
+      ],
+      "significant": "False"
+    },
+    {
+      "variable_x": "avg_expenses",
+      "variable_y": "volunteers_per_org",
+      "pearson_r": 0.1036,
+      "pearson_p": 0.193948,
+      "spearman_r": 0.3747,
+      "spearman_p": 1e-06,
+      "mutual_information": 0.219,
+      "regression_coef": 0.0,
+      "regression_r_squared": 0.0107,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.0529,
+        0.2551
+      ],
+      "significant": "False"
+    },
+    {
+      "variable_x": "avg_expenses",
+      "variable_y": "population_16_plus",
+      "pearson_r": 0.1019,
+      "pearson_p": 0.201024,
+      "spearman_r": 0.3907,
+      "spearman_p": 0.0,
+      "mutual_information": 0.2457,
+      "regression_coef": 0.0014,
+      "regression_r_squared": 0.0104,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.0546,
+        0.2536
+      ],
+      "significant": "False"
+    },
+    {
+      "variable_x": "avg_revenue",
+      "variable_y": "volunteers_per_org",
+      "pearson_r": 0.0988,
+      "pearson_p": 0.215227,
+      "spearman_r": 0.3919,
+      "spearman_p": 0.0,
+      "mutual_information": 0.2657,
+      "regression_coef": 0.0,
+      "regression_r_squared": 0.0098,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.0577,
+        0.2506
+      ],
+      "significant": "False"
+    },
+    {
+      "variable_x": "total_gov_grants",
+      "variable_y": "food_insecurity_in_the_past_12_months_among_adults",
+      "pearson_r": -0.0984,
+      "pearson_p": 0.217378,
+      "spearman_r": -0.2698,
+      "spearman_p": 0.000584,
+      "mutual_information": 0.0,
+      "regression_coef": -0.0,
+      "regression_r_squared": 0.0097,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.2502,
+        0.0582
+      ],
+      "significant": "False"
+    },
+    {
+      "variable_x": "total_org_grants",
+      "variable_y": "avg_expenses",
+      "pearson_r": 0.0971,
+      "pearson_p": 0.223326,
+      "spearman_r": 0.3841,
+      "spearman_p": 1e-06,
+      "mutual_information": 0.0417,
+      "regression_coef": 32507.8646,
+      "regression_r_squared": 0.0094,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.0594,
+        0.249
+      ],
+      "significant": "False"
+    },
+    {
+      "variable_x": "total_revenue",
+      "variable_y": "housing_insecurity_in_the_past_12_months_among_adults",
+      "pearson_r": -0.0916,
+      "pearson_p": 0.250749,
+      "spearman_r": -0.2186,
+      "spearman_p": 0.005632,
+      "mutual_information": 0.0,
+      "regression_coef": -0.0,
+      "regression_r_squared": 0.0084,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.2438,
+        0.065
+      ],
+      "significant": "False"
+    },
+    {
+      "variable_x": "total_volunteers",
+      "variable_y": "food_insecurity_in_the_past_12_months_among_adults",
+      "pearson_r": -0.0893,
+      "pearson_p": 0.262736,
+      "spearman_r": -0.4543,
+      "spearman_p": 0.0,
+      "mutual_information": 0.0251,
+      "regression_coef": -0.0,
+      "regression_r_squared": 0.008,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.2416,
+        0.0672
+      ],
+      "significant": "False"
+    },
+    {
+      "variable_x": "total_expenses",
+      "variable_y": "housing_insecurity_in_the_past_12_months_among_adults",
+      "pearson_r": -0.0884,
+      "pearson_p": 0.267718,
+      "spearman_r": -0.2041,
+      "spearman_p": 0.009857,
+      "mutual_information": 0.0046,
+      "regression_coef": -0.0,
+      "regression_r_squared": 0.0078,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.2408,
+        0.0682
+      ],
+      "significant": "False"
+    },
+    {
+      "variable_x": "total_volunteers",
+      "variable_y": "binge_drinking_among_adults",
+      "pearson_r": 0.0871,
+      "pearson_p": 0.274714,
+      "spearman_r": 0.2953,
+      "spearman_p": 0.000158,
+      "mutual_information": 0.0,
+      "regression_coef": 0.0,
+      "regression_r_squared": 0.0076,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.0694,
+        0.2395
+      ],
+      "significant": "False"
+    },
+    {
+      "variable_x": "volunteers_per_org",
+      "variable_y": "depression_among_adults",
+      "pearson_r": -0.083,
+      "pearson_p": 0.298306,
+      "spearman_r": -0.1413,
+      "spearman_p": 0.075596,
+      "mutual_information": 0.0721,
+      "regression_coef": -0.0001,
+      "regression_r_squared": 0.0069,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.2356,
+        0.0736
+      ],
+      "significant": "False"
+    },
+    {
+      "variable_x": "total_org_grants",
+      "variable_y": "housing_insecurity_in_the_past_12_months_among_adults",
+      "pearson_r": -0.0821,
+      "pearson_p": 0.303696,
+      "spearman_r": -0.2186,
+      "spearman_p": 0.005626,
+      "mutual_information": 0.0705,
+      "regression_coef": -0.0135,
+      "regression_r_squared": 0.0067,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.2347,
+        0.0745
+      ],
+      "significant": "False"
+    },
+    {
+      "variable_x": "avg_expenses",
+      "variable_y": "housing_insecurity_in_the_past_12_months_among_adults",
+      "pearson_r": 0.077,
+      "pearson_p": 0.334699,
+      "spearman_r": -0.0302,
+      "spearman_p": 0.705508,
+      "mutual_information": 0.0,
+      "regression_coef": 0.0,
+      "regression_r_squared": 0.0059,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.0796,
+        0.2299
+      ],
+      "significant": "False"
+    },
+    {
+      "variable_x": "avg_expenses",
+      "variable_y": "food_insecurity_in_the_past_12_months_among_adults",
+      "pearson_r": 0.0731,
+      "pearson_p": 0.359509,
+      "spearman_r": -0.068,
+      "spearman_p": 0.394444,
+      "mutual_information": 0.0,
+      "regression_coef": 0.0,
+      "regression_r_squared": 0.0054,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.0835,
+        0.2262
+      ],
+      "significant": "False"
+    },
+    {
+      "variable_x": "avg_revenue",
+      "variable_y": "housing_insecurity_in_the_past_12_months_among_adults",
+      "pearson_r": 0.0704,
+      "pearson_p": 0.377627,
+      "spearman_r": -0.0508,
+      "spearman_p": 0.525218,
+      "mutual_information": 0.0,
+      "regression_coef": 0.0,
+      "regression_r_squared": 0.005,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.0862,
+        0.2236
+      ],
+      "significant": "False"
+    },
+    {
+      "variable_x": "avg_revenue",
+      "variable_y": "food_insecurity_in_the_past_12_months_among_adults",
+      "pearson_r": 0.0648,
+      "pearson_p": 0.416812,
+      "spearman_r": -0.0889,
+      "spearman_p": 0.265314,
+      "mutual_information": 0.0,
+      "regression_coef": 0.0,
+      "regression_r_squared": 0.0042,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.0917,
+        0.2183
+      ],
+      "significant": "False"
+    },
+    {
+      "variable_x": "depression_among_adults",
+      "variable_y": "obesity_among_adults",
+      "pearson_r": -0.0647,
+      "pearson_p": 0.417457,
+      "spearman_r": -0.1734,
+      "spearman_p": 0.028802,
+      "mutual_information": 0.1702,
+      "regression_coef": -0.1684,
+      "regression_r_squared": 0.0042,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.2182,
+        0.0918
+      ],
+      "significant": "False"
+    },
+    {
+      "variable_x": "total_expenses",
+      "variable_y": "volunteers_per_org",
+      "pearson_r": 0.0597,
+      "pearson_p": 0.455055,
+      "spearman_r": 0.661,
+      "spearman_p": 0.0,
+      "mutual_information": 0.2044,
+      "regression_coef": 0.0,
+      "regression_r_squared": 0.0036,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.0969,
+        0.2133
+      ],
+      "significant": "False"
+    },
+    {
+      "variable_x": "avg_expenses",
+      "variable_y": "median_household_income",
+      "pearson_r": -0.0593,
+      "pearson_p": 0.458124,
+      "spearman_r": 0.1323,
+      "spearman_p": 0.096543,
+      "mutual_information": 0.0,
+      "regression_coef": -0.0001,
+      "regression_r_squared": 0.0035,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.2129,
+        0.0973
+      ],
+      "significant": "False"
+    },
+    {
+      "variable_x": "total_revenue",
+      "variable_y": "volunteers_per_org",
+      "pearson_r": 0.0582,
+      "pearson_p": 0.466335,
+      "spearman_r": 0.6685,
+      "spearman_p": 0.0,
+      "mutual_information": 0.2378,
+      "regression_coef": 0.0,
+      "regression_r_squared": 0.0034,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.0984,
+        0.2119
+      ],
+      "significant": "False"
+    },
+    {
+      "variable_x": "total_volunteers",
+      "variable_y": "housing_insecurity_in_the_past_12_months_among_adults",
+      "pearson_r": -0.0533,
+      "pearson_p": 0.504793,
+      "spearman_r": -0.3659,
+      "spearman_p": 2e-06,
+      "mutual_information": 0.0404,
+      "regression_coef": -0.0,
+      "regression_r_squared": 0.0028,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.2072,
+        0.1032
+      ],
+      "significant": "False"
+    },
+    {
+      "variable_x": "total_gov_grants",
+      "variable_y": "housing_insecurity_in_the_past_12_months_among_adults",
+      "pearson_r": -0.0528,
+      "pearson_p": 0.508933,
+      "spearman_r": -0.1934,
+      "spearman_p": 0.01458,
+      "mutual_information": 0.0251,
+      "regression_coef": -0.0,
+      "regression_r_squared": 0.0028,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.2067,
+        0.1037
+      ],
+      "significant": "False"
+    },
+    {
+      "variable_x": "total_gov_grants",
+      "variable_y": "volunteers_per_org",
+      "pearson_r": 0.0526,
+      "pearson_p": 0.510581,
+      "spearman_r": 0.6656,
+      "spearman_p": 0.0,
+      "mutual_information": 0.1904,
+      "regression_coef": 0.0,
+      "regression_r_squared": 0.0028,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.1039,
+        0.2065
+      ],
+      "significant": "False"
+    },
+    {
+      "variable_x": "org_count",
+      "variable_y": "volunteers_per_org",
+      "pearson_r": 0.0506,
+      "pearson_p": 0.52677,
+      "spearman_r": 0.8183,
+      "spearman_p": 0.0,
+      "mutual_information": 0.4276,
+      "regression_coef": 0.2727,
+      "regression_r_squared": 0.0026,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.1059,
+        0.2046
+      ],
+      "significant": "False"
+    },
+    {
+      "variable_x": "avg_expenses",
+      "variable_y": "fair_or_poor_self_rated_health_status_among_adults",
+      "pearson_r": 0.0496,
+      "pearson_p": 0.534391,
+      "spearman_r": -0.1451,
+      "spearman_p": 0.068004,
+      "mutual_information": 0.0369,
+      "regression_coef": 0.0,
+      "regression_r_squared": 0.0025,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.1068,
+        0.2037
+      ],
+      "significant": "False"
+    },
+    {
+      "variable_x": "volunteers_per_org",
+      "variable_y": "housing_insecurity_in_the_past_12_months_among_adults",
+      "pearson_r": 0.0477,
+      "pearson_p": 0.550139,
+      "spearman_r": -0.3686,
+      "spearman_p": 2e-06,
+      "mutual_information": 0.0183,
+      "regression_coef": 0.0001,
+      "regression_r_squared": 0.0023,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.1087,
+        0.2019
+      ],
+      "significant": "False"
+    },
+    {
+      "variable_x": "volunteers_per_org",
+      "variable_y": "binge_drinking_among_adults",
+      "pearson_r": -0.0472,
+      "pearson_p": 0.554972,
+      "spearman_r": 0.2771,
+      "spearman_p": 0.000405,
+      "mutual_information": 0.0,
+      "regression_coef": -0.0001,
+      "regression_r_squared": 0.0022,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.2013,
+        0.1093
+      ],
+      "significant": "False"
+    },
+    {
+      "variable_x": "avg_revenue",
+      "variable_y": "median_household_income",
+      "pearson_r": -0.0462,
+      "pearson_p": 0.56287,
+      "spearman_r": 0.1493,
+      "spearman_p": 0.06039,
+      "mutual_information": 0.0,
+      "regression_coef": -0.0001,
+      "regression_r_squared": 0.0021,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.2004,
+        0.1102
+      ],
+      "significant": "False"
+    },
+    {
+      "variable_x": "total_org_grants",
+      "variable_y": "volunteers_per_org",
+      "pearson_r": 0.0436,
+      "pearson_p": 0.584858,
+      "spearman_r": 0.5711,
+      "spearman_p": 0.0,
+      "mutual_information": 0.055,
+      "regression_coef": 2.6458,
+      "regression_r_squared": 0.0019,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.1128,
+        0.198
+      ],
+      "significant": "False"
+    },
+    {
+      "variable_x": "volunteers_per_org",
+      "variable_y": "median_household_income",
+      "pearson_r": -0.0415,
+      "pearson_p": 0.603458,
+      "spearman_r": 0.5058,
+      "spearman_p": 0.0,
+      "mutual_information": 0.0546,
+      "regression_coef": -0.4825,
+      "regression_r_squared": 0.0017,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.1959,
+        0.1149
+      ],
+      "significant": "False"
+    },
+    {
+      "variable_x": "avg_revenue",
+      "variable_y": "fair_or_poor_self_rated_health_status_among_adults",
+      "pearson_r": 0.0366,
+      "pearson_p": 0.647178,
+      "spearman_r": -0.1656,
+      "spearman_p": 0.036957,
+      "mutual_information": 0.0209,
+      "regression_coef": 0.0,
+      "regression_r_squared": 0.0013,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.1198,
+        0.1911
+      ],
+      "significant": "False"
+    },
+    {
+      "variable_x": "volunteers_per_org",
+      "variable_y": "food_insecurity_in_the_past_12_months_among_adults",
+      "pearson_r": 0.0354,
+      "pearson_p": 0.657412,
+      "spearman_r": -0.4402,
+      "spearman_p": 0.0,
+      "mutual_information": 0.0358,
+      "regression_coef": 0.0001,
+      "regression_r_squared": 0.0013,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.1209,
+        0.19
+      ],
+      "significant": "False"
+    },
+    {
+      "variable_x": "volunteers_per_org",
+      "variable_y": "population_16_plus",
+      "pearson_r": 0.0348,
+      "pearson_p": 0.663348,
+      "spearman_r": 0.7644,
+      "spearman_p": 0.0,
+      "mutual_information": 0.2539,
+      "regression_coef": 2.727,
+      "regression_r_squared": 0.0012,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.1215,
+        0.1894
+      ],
+      "significant": "False"
+    },
+    {
+      "variable_x": "avg_revenue",
+      "variable_y": "depression_among_adults",
+      "pearson_r": -0.0304,
+      "pearson_p": 0.703907,
+      "spearman_r": -0.0747,
+      "spearman_p": 0.349422,
+      "mutual_information": 0.0579,
+      "regression_coef": -0.0,
+      "regression_r_squared": 0.0009,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.1851,
+        0.1259
+      ],
+      "significant": "False"
+    },
+    {
+      "variable_x": "avg_expenses",
+      "variable_y": "any_disability_among_adults",
+      "pearson_r": 0.0275,
+      "pearson_p": 0.730935,
+      "spearman_r": -0.1728,
+      "spearman_p": 0.029367,
+      "mutual_information": 0.0,
+      "regression_coef": 0.0,
+      "regression_r_squared": 0.0008,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.1287,
+        0.1824
+      ],
+      "significant": "False"
+    },
+    {
+      "variable_x": "avg_expenses",
+      "variable_y": "per_capita_income",
+      "pearson_r": -0.0249,
+      "pearson_p": 0.755184,
+      "spearman_r": 0.1473,
+      "spearman_p": 0.063956,
+      "mutual_information": 0.0445,
+      "regression_coef": -0.0,
+      "regression_r_squared": 0.0006,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.1799,
+        0.1312
+      ],
+      "significant": "False"
+    },
+    {
+      "variable_x": "volunteers_per_org",
+      "variable_y": "per_capita_income",
+      "pearson_r": -0.0211,
+      "pearson_p": 0.791596,
+      "spearman_r": 0.5744,
+      "spearman_p": 0.0,
+      "mutual_information": 0.1046,
+      "regression_coef": -0.1076,
+      "regression_r_squared": 0.0004,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.1762,
+        0.135
+      ],
+      "significant": "False"
+    },
+    {
+      "variable_x": "avg_expenses",
+      "variable_y": "depression_among_adults",
+      "pearson_r": -0.0181,
+      "pearson_p": 0.820814,
+      "spearman_r": -0.0777,
+      "spearman_p": 0.330545,
+      "mutual_information": 0.0528,
+      "regression_coef": -0.0,
+      "regression_r_squared": 0.0003,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.1733,
+        0.1379
+      ],
+      "significant": "False"
+    },
+    {
+      "variable_x": "volunteers_per_org",
+      "variable_y": "any_disability_among_adults",
+      "pearson_r": -0.0172,
+      "pearson_p": 0.829519,
+      "spearman_r": -0.5613,
+      "spearman_p": 0.0,
+      "mutual_information": 0.0585,
+      "regression_coef": -0.0001,
+      "regression_r_squared": 0.0003,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.1724,
+        0.1388
+      ],
+      "significant": "False"
+    },
+    {
+      "variable_x": "avg_expenses",
+      "variable_y": "binge_drinking_among_adults",
+      "pearson_r": -0.0141,
+      "pearson_p": 0.860149,
+      "spearman_r": 0.0708,
+      "spearman_p": 0.375481,
+      "mutual_information": 0.0,
+      "regression_coef": -0.0,
+      "regression_r_squared": 0.0002,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.1694,
+        0.1419
+      ],
+      "significant": "False"
+    },
+    {
+      "variable_x": "depression_among_adults",
+      "variable_y": "fair_or_poor_self_rated_health_status_among_adults",
+      "pearson_r": 0.014,
+      "pearson_p": 0.861213,
+      "spearman_r": -0.044,
+      "spearman_p": 0.582083,
+      "mutual_information": 0.04,
+      "regression_coef": 0.0425,
+      "regression_r_squared": 0.0002,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.142,
+        0.1693
+      ],
+      "significant": "False"
+    },
+    {
+      "variable_x": "avg_revenue",
+      "variable_y": "any_disability_among_adults",
+      "pearson_r": 0.0134,
+      "pearson_p": 0.86657,
+      "spearman_r": -0.1907,
+      "spearman_p": 0.016021,
+      "mutual_information": 0.0,
+      "regression_coef": 0.0,
+      "regression_r_squared": 0.0002,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.1425,
+        0.1687
+      ],
+      "significant": "False"
+    },
+    {
+      "variable_x": "avg_expenses",
+      "variable_y": "obesity_among_adults",
+      "pearson_r": 0.0129,
+      "pearson_p": 0.872174,
+      "spearman_r": -0.1016,
+      "spearman_p": 0.202446,
+      "mutual_information": 0.0,
+      "regression_coef": 0.0,
+      "regression_r_squared": 0.0002,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.1431,
+        0.1682
+      ],
+      "significant": "False"
+    },
+    {
+      "variable_x": "avg_revenue",
+      "variable_y": "per_capita_income",
+      "pearson_r": -0.0085,
+      "pearson_p": 0.915168,
+      "spearman_r": 0.1639,
+      "spearman_p": 0.038951,
+      "mutual_information": 0.0753,
+      "regression_coef": -0.0,
+      "regression_r_squared": 0.0001,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.1639,
+        0.1473
+      ],
+      "significant": "False"
+    },
+    {
+      "variable_x": "volunteers_per_org",
+      "variable_y": "obesity_among_adults",
+      "pearson_r": -0.0071,
+      "pearson_p": 0.929345,
+      "spearman_r": -0.4307,
+      "spearman_p": 0.0,
+      "mutual_information": 0.0505,
+      "regression_coef": -0.0,
+      "regression_r_squared": 0.0001,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.1626,
+        0.1487
+      ],
+      "significant": "False"
+    },
+    {
+      "variable_x": "volunteers_per_org",
+      "variable_y": "fair_or_poor_self_rated_health_status_among_adults",
+      "pearson_r": -0.0065,
+      "pearson_p": 0.935587,
+      "spearman_r": -0.5428,
+      "spearman_p": 0.0,
+      "mutual_information": 0.0788,
+      "regression_coef": -0.0,
+      "regression_r_squared": 0.0,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.1619,
+        0.1493
+      ],
+      "significant": "False"
+    },
+    {
+      "variable_x": "avg_revenue",
+      "variable_y": "binge_drinking_among_adults",
+      "pearson_r": -0.0062,
+      "pearson_p": 0.938368,
+      "spearman_r": 0.0802,
+      "spearman_p": 0.315072,
+      "mutual_information": 0.0311,
+      "regression_coef": -0.0,
+      "regression_r_squared": 0.0,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.1617,
+        0.1496
+      ],
+      "significant": "False"
+    },
+    {
+      "variable_x": "avg_revenue",
+      "variable_y": "obesity_among_adults",
+      "pearson_r": -0.0016,
+      "pearson_p": 0.983971,
+      "spearman_r": -0.1227,
+      "spearman_p": 0.123252,
+      "mutual_information": 0.0,
+      "regression_coef": -0.0,
+      "regression_r_squared": 0.0,
+      "sample_size": 159,
+      "pearson_ci": [
+        -0.1572,
+        0.1541
+      ],
+      "significant": "False"
     }
   ],
   "correlation_matrix": {
-    "zip_code": {
-      "zip_code": 1.0,
-      "volunteer_hours": -0.3551,
-      "retention_rate": -0.5802,
-      "engagement_score": -0.5441,
-      "median_income": -0.6594,
-      "education_pct": -0.6477,
-      "unemployment_rate": 0.696,
-      "population": 0.7191
+    "county_fips": {
+      "county_fips": 1.0,
+      "org_count": -0.1108,
+      "total_revenue": -0.1015,
+      "total_expenses": -0.0994,
+      "total_gov_grants": -0.0911,
+      "total_org_grants": -0.0768,
+      "total_volunteers": -0.0314,
+      "avg_revenue": 0.0206,
+      "avg_expenses": 0.0224,
+      "volunteers_per_org": 0.0893,
+      "population_16_plus": -0.1602,
+      "unemployment_rate": NaN,
+      "median_household_income": -0.1634,
+      "per_capita_income": -0.1152,
+      "poverty_rate_all_people": NaN,
+      "any_disability_among_adults": 0.1863,
+      "binge_drinking_among_adults": -0.2641,
+      "depression_among_adults": -0.1042,
+      "fair_or_poor_self_rated_health_status_among_adults": 0.1714,
+      "food_insecurity_in_the_past_12_months_among_adults": 0.0911,
+      "housing_insecurity_in_the_past_12_months_among_adults": 0.0662,
+      "obesity_among_adults": 0.1867
     },
-    "volunteer_hours": {
-      "zip_code": -0.3551,
-      "volunteer_hours": 1.0,
-      "retention_rate": 0.7937,
-      "engagement_score": 0.7985,
-      "median_income": 0.646,
-      "education_pct": 0.6588,
-      "unemployment_rate": -0.5911,
-      "population": -0.4787
+    "org_count": {
+      "county_fips": -0.1108,
+      "org_count": 1.0,
+      "total_revenue": 0.9619,
+      "total_expenses": 0.9586,
+      "total_gov_grants": 0.9084,
+      "total_org_grants": 0.9737,
+      "total_volunteers": 0.8934,
+      "avg_revenue": 0.1212,
+      "avg_expenses": 0.1093,
+      "volunteers_per_org": 0.0506,
+      "population_16_plus": 0.8882,
+      "unemployment_rate": NaN,
+      "median_household_income": 0.3003,
+      "per_capita_income": 0.4775,
+      "poverty_rate_all_people": NaN,
+      "any_disability_among_adults": -0.3918,
+      "binge_drinking_among_adults": 0.14,
+      "depression_among_adults": -0.3492,
+      "fair_or_poor_self_rated_health_status_among_adults": -0.3044,
+      "food_insecurity_in_the_past_12_months_among_adults": -0.1769,
+      "housing_insecurity_in_the_past_12_months_among_adults": -0.1155,
+      "obesity_among_adults": -0.3506
     },
-    "retention_rate": {
-      "zip_code": -0.5802,
-      "volunteer_hours": 0.7937,
-      "retention_rate": 1.0,
-      "engagement_score": 0.9969,
-      "median_income": 0.9546,
-      "education_pct": 0.9589,
-      "unemployment_rate": -0.9451,
-      "population": -0.8786
+    "total_revenue": {
+      "county_fips": -0.1015,
+      "org_count": 0.9619,
+      "total_revenue": 1.0,
+      "total_expenses": 0.9996,
+      "total_gov_grants": 0.9625,
+      "total_org_grants": 0.9442,
+      "total_volunteers": 0.8854,
+      "avg_revenue": 0.1715,
+      "avg_expenses": 0.1602,
+      "volunteers_per_org": 0.0582,
+      "population_16_plus": 0.8021,
+      "unemployment_rate": NaN,
+      "median_household_income": 0.2363,
+      "per_capita_income": 0.4311,
+      "poverty_rate_all_people": NaN,
+      "any_disability_among_adults": -0.3296,
+      "binge_drinking_among_adults": 0.1241,
+      "depression_among_adults": -0.3008,
+      "fair_or_poor_self_rated_health_status_among_adults": -0.2514,
+      "food_insecurity_in_the_past_12_months_among_adults": -0.1416,
+      "housing_insecurity_in_the_past_12_months_among_adults": -0.0916,
+      "obesity_among_adults": -0.3226
     },
-    "engagement_score": {
-      "zip_code": -0.5441,
-      "volunteer_hours": 0.7985,
-      "retention_rate": 0.9969,
-      "engagement_score": 1.0,
-      "median_income": 0.9442,
-      "education_pct": 0.9489,
-      "unemployment_rate": -0.9332,
-      "population": -0.8655
+    "total_expenses": {
+      "county_fips": -0.0994,
+      "org_count": 0.9586,
+      "total_revenue": 0.9996,
+      "total_expenses": 1.0,
+      "total_gov_grants": 0.9684,
+      "total_org_grants": 0.9405,
+      "total_volunteers": 0.8843,
+      "avg_revenue": 0.1733,
+      "avg_expenses": 0.1626,
+      "volunteers_per_org": 0.0597,
+      "population_16_plus": 0.7979,
+      "unemployment_rate": NaN,
+      "median_household_income": 0.2318,
+      "per_capita_income": 0.4263,
+      "poverty_rate_all_people": NaN,
+      "any_disability_among_adults": -0.3265,
+      "binge_drinking_among_adults": 0.123,
+      "depression_among_adults": -0.2996,
+      "fair_or_poor_self_rated_health_status_among_adults": -0.2481,
+      "food_insecurity_in_the_past_12_months_among_adults": -0.1384,
+      "housing_insecurity_in_the_past_12_months_among_adults": -0.0884,
+      "obesity_among_adults": -0.3186
     },
-    "median_income": {
-      "zip_code": -0.6594,
-      "volunteer_hours": 0.646,
-      "retention_rate": 0.9546,
-      "engagement_score": 0.9442,
-      "median_income": 1.0,
-      "education_pct": 0.9985,
-      "unemployment_rate": -0.975,
-      "population": -0.9271
+    "total_gov_grants": {
+      "county_fips": -0.0911,
+      "org_count": 0.9084,
+      "total_revenue": 0.9625,
+      "total_expenses": 0.9684,
+      "total_gov_grants": 1.0,
+      "total_org_grants": 0.8943,
+      "total_volunteers": 0.8608,
+      "avg_revenue": 0.1358,
+      "avg_expenses": 0.1277,
+      "volunteers_per_org": 0.0526,
+      "population_16_plus": 0.724,
+      "unemployment_rate": NaN,
+      "median_household_income": 0.1706,
+      "per_capita_income": 0.3679,
+      "poverty_rate_all_people": NaN,
+      "any_disability_among_adults": -0.2815,
+      "binge_drinking_among_adults": 0.1071,
+      "depression_among_adults": -0.2702,
+      "fair_or_poor_self_rated_health_status_among_adults": -0.2067,
+      "food_insecurity_in_the_past_12_months_among_adults": -0.0984,
+      "housing_insecurity_in_the_past_12_months_among_adults": -0.0528,
+      "obesity_among_adults": -0.2778
     },
-    "education_pct": {
-      "zip_code": -0.6477,
-      "volunteer_hours": 0.6588,
-      "retention_rate": 0.9589,
-      "engagement_score": 0.9489,
-      "median_income": 0.9985,
-      "education_pct": 1.0,
-      "unemployment_rate": -0.9747,
-      "population": -0.9257
+    "total_org_grants": {
+      "county_fips": -0.0768,
+      "org_count": 0.9737,
+      "total_revenue": 0.9442,
+      "total_expenses": 0.9405,
+      "total_gov_grants": 0.8943,
+      "total_org_grants": 1.0,
+      "total_volunteers": 0.9381,
+      "avg_revenue": 0.1068,
+      "avg_expenses": 0.0971,
+      "volunteers_per_org": 0.0436,
+      "population_16_plus": 0.7781,
+      "unemployment_rate": NaN,
+      "median_household_income": 0.2225,
+      "per_capita_income": 0.4116,
+      "poverty_rate_all_people": NaN,
+      "any_disability_among_adults": -0.2967,
+      "binge_drinking_among_adults": 0.1173,
+      "depression_among_adults": -0.2847,
+      "fair_or_poor_self_rated_health_status_among_adults": -0.2289,
+      "food_insecurity_in_the_past_12_months_among_adults": -0.1286,
+      "housing_insecurity_in_the_past_12_months_among_adults": -0.0821,
+      "obesity_among_adults": -0.2974
+    },
+    "total_volunteers": {
+      "county_fips": -0.0314,
+      "org_count": 0.8934,
+      "total_revenue": 0.8854,
+      "total_expenses": 0.8843,
+      "total_gov_grants": 0.8608,
+      "total_org_grants": 0.9381,
+      "total_volunteers": 1.0,
+      "avg_revenue": 0.1146,
+      "avg_expenses": 0.1091,
+      "volunteers_per_org": 0.3397,
+      "population_16_plus": 0.6518,
+      "unemployment_rate": NaN,
+      "median_household_income": 0.161,
+      "per_capita_income": 0.3439,
+      "poverty_rate_all_people": NaN,
+      "any_disability_among_adults": -0.2295,
+      "binge_drinking_among_adults": 0.0871,
+      "depression_among_adults": -0.2532,
+      "fair_or_poor_self_rated_health_status_among_adults": -0.1762,
+      "food_insecurity_in_the_past_12_months_among_adults": -0.0893,
+      "housing_insecurity_in_the_past_12_months_among_adults": -0.0533,
+      "obesity_among_adults": -0.2414
+    },
+    "avg_revenue": {
+      "county_fips": 0.0206,
+      "org_count": 0.1212,
+      "total_revenue": 0.1715,
+      "total_expenses": 0.1733,
+      "total_gov_grants": 0.1358,
+      "total_org_grants": 0.1068,
+      "total_volunteers": 0.1146,
+      "avg_revenue": 1.0,
+      "avg_expenses": 0.998,
+      "volunteers_per_org": 0.0988,
+      "population_16_plus": 0.1159,
+      "unemployment_rate": NaN,
+      "median_household_income": -0.0462,
+      "per_capita_income": -0.0085,
+      "poverty_rate_all_people": NaN,
+      "any_disability_among_adults": 0.0134,
+      "binge_drinking_among_adults": -0.0062,
+      "depression_among_adults": -0.0304,
+      "fair_or_poor_self_rated_health_status_among_adults": 0.0366,
+      "food_insecurity_in_the_past_12_months_among_adults": 0.0648,
+      "housing_insecurity_in_the_past_12_months_among_adults": 0.0704,
+      "obesity_among_adults": -0.0016
+    },
+    "avg_expenses": {
+      "county_fips": 0.0224,
+      "org_count": 0.1093,
+      "total_revenue": 0.1602,
+      "total_expenses": 0.1626,
+      "total_gov_grants": 0.1277,
+      "total_org_grants": 0.0971,
+      "total_volunteers": 0.1091,
+      "avg_revenue": 0.998,
+      "avg_expenses": 1.0,
+      "volunteers_per_org": 0.1036,
+      "population_16_plus": 0.1019,
+      "unemployment_rate": NaN,
+      "median_household_income": -0.0593,
+      "per_capita_income": -0.0249,
+      "poverty_rate_all_people": NaN,
+      "any_disability_among_adults": 0.0275,
+      "binge_drinking_among_adults": -0.0141,
+      "depression_among_adults": -0.0181,
+      "fair_or_poor_self_rated_health_status_among_adults": 0.0496,
+      "food_insecurity_in_the_past_12_months_among_adults": 0.0731,
+      "housing_insecurity_in_the_past_12_months_among_adults": 0.077,
+      "obesity_among_adults": 0.0129
+    },
+    "volunteers_per_org": {
+      "county_fips": 0.0893,
+      "org_count": 0.0506,
+      "total_revenue": 0.0582,
+      "total_expenses": 0.0597,
+      "total_gov_grants": 0.0526,
+      "total_org_grants": 0.0436,
+      "total_volunteers": 0.3397,
+      "avg_revenue": 0.0988,
+      "avg_expenses": 0.1036,
+      "volunteers_per_org": 1.0,
+      "population_16_plus": 0.0348,
+      "unemployment_rate": NaN,
+      "median_household_income": -0.0415,
+      "per_capita_income": -0.0211,
+      "poverty_rate_all_people": NaN,
+      "any_disability_among_adults": -0.0172,
+      "binge_drinking_among_adults": -0.0472,
+      "depression_among_adults": -0.083,
+      "fair_or_poor_self_rated_health_status_among_adults": -0.0065,
+      "food_insecurity_in_the_past_12_months_among_adults": 0.0354,
+      "housing_insecurity_in_the_past_12_months_among_adults": 0.0477,
+      "obesity_among_adults": -0.0071
+    },
+    "population_16_plus": {
+      "county_fips": -0.1602,
+      "org_count": 0.8882,
+      "total_revenue": 0.8021,
+      "total_expenses": 0.7979,
+      "total_gov_grants": 0.724,
+      "total_org_grants": 0.7781,
+      "total_volunteers": 0.6518,
+      "avg_revenue": 0.1159,
+      "avg_expenses": 0.1019,
+      "volunteers_per_org": 0.0348,
+      "population_16_plus": 1.0,
+      "unemployment_rate": NaN,
+      "median_household_income": 0.4393,
+      "per_capita_income": 0.5193,
+      "poverty_rate_all_people": NaN,
+      "any_disability_among_adults": -0.5368,
+      "binge_drinking_among_adults": 0.1741,
+      "depression_among_adults": -0.4364,
+      "fair_or_poor_self_rated_health_status_among_adults": -0.4174,
+      "food_insecurity_in_the_past_12_months_among_adults": -0.2443,
+      "housing_insecurity_in_the_past_12_months_among_adults": -0.1512,
+      "obesity_among_adults": -0.3808
     },
     "unemployment_rate": {
-      "zip_code": 0.696,
-      "volunteer_hours": -0.5911,
-      "retention_rate": -0.9451,
-      "engagement_score": -0.9332,
-      "median_income": -0.975,
-      "education_pct": -0.9747,
-      "unemployment_rate": 1.0,
-      "population": 0.9734
+      "county_fips": NaN,
+      "org_count": NaN,
+      "total_revenue": NaN,
+      "total_expenses": NaN,
+      "total_gov_grants": NaN,
+      "total_org_grants": NaN,
+      "total_volunteers": NaN,
+      "avg_revenue": NaN,
+      "avg_expenses": NaN,
+      "volunteers_per_org": NaN,
+      "population_16_plus": NaN,
+      "unemployment_rate": NaN,
+      "median_household_income": NaN,
+      "per_capita_income": NaN,
+      "poverty_rate_all_people": NaN,
+      "any_disability_among_adults": NaN,
+      "binge_drinking_among_adults": NaN,
+      "depression_among_adults": NaN,
+      "fair_or_poor_self_rated_health_status_among_adults": NaN,
+      "food_insecurity_in_the_past_12_months_among_adults": NaN,
+      "housing_insecurity_in_the_past_12_months_among_adults": NaN,
+      "obesity_among_adults": NaN
     },
-    "population": {
-      "zip_code": 0.7191,
-      "volunteer_hours": -0.4787,
-      "retention_rate": -0.8786,
-      "engagement_score": -0.8655,
-      "median_income": -0.9271,
-      "education_pct": -0.9257,
-      "unemployment_rate": 0.9734,
-      "population": 1.0
+    "median_household_income": {
+      "county_fips": -0.1634,
+      "org_count": 0.3003,
+      "total_revenue": 0.2363,
+      "total_expenses": 0.2318,
+      "total_gov_grants": 0.1706,
+      "total_org_grants": 0.2225,
+      "total_volunteers": 0.161,
+      "avg_revenue": -0.0462,
+      "avg_expenses": -0.0593,
+      "volunteers_per_org": -0.0415,
+      "population_16_plus": 0.4393,
+      "unemployment_rate": NaN,
+      "median_household_income": 1.0,
+      "per_capita_income": 0.8667,
+      "poverty_rate_all_people": NaN,
+      "any_disability_among_adults": -0.9102,
+      "binge_drinking_among_adults": 0.5555,
+      "depression_among_adults": -0.2159,
+      "fair_or_poor_self_rated_health_status_among_adults": -0.8895,
+      "food_insecurity_in_the_past_12_months_among_adults": -0.8132,
+      "housing_insecurity_in_the_past_12_months_among_adults": -0.7309,
+      "obesity_among_adults": -0.7087
+    },
+    "per_capita_income": {
+      "county_fips": -0.1152,
+      "org_count": 0.4775,
+      "total_revenue": 0.4311,
+      "total_expenses": 0.4263,
+      "total_gov_grants": 0.3679,
+      "total_org_grants": 0.4116,
+      "total_volunteers": 0.3439,
+      "avg_revenue": -0.0085,
+      "avg_expenses": -0.0249,
+      "volunteers_per_org": -0.0211,
+      "population_16_plus": 0.5193,
+      "unemployment_rate": NaN,
+      "median_household_income": 0.8667,
+      "per_capita_income": 1.0,
+      "poverty_rate_all_people": NaN,
+      "any_disability_among_adults": -0.8163,
+      "binge_drinking_among_adults": 0.3656,
+      "depression_among_adults": -0.2669,
+      "fair_or_poor_self_rated_health_status_among_adults": -0.8186,
+      "food_insecurity_in_the_past_12_months_among_adults": -0.7935,
+      "housing_insecurity_in_the_past_12_months_among_adults": -0.7415,
+      "obesity_among_adults": -0.7408
+    },
+    "poverty_rate_all_people": {
+      "county_fips": NaN,
+      "org_count": NaN,
+      "total_revenue": NaN,
+      "total_expenses": NaN,
+      "total_gov_grants": NaN,
+      "total_org_grants": NaN,
+      "total_volunteers": NaN,
+      "avg_revenue": NaN,
+      "avg_expenses": NaN,
+      "volunteers_per_org": NaN,
+      "population_16_plus": NaN,
+      "unemployment_rate": NaN,
+      "median_household_income": NaN,
+      "per_capita_income": NaN,
+      "poverty_rate_all_people": NaN,
+      "any_disability_among_adults": NaN,
+      "binge_drinking_among_adults": NaN,
+      "depression_among_adults": NaN,
+      "fair_or_poor_self_rated_health_status_among_adults": NaN,
+      "food_insecurity_in_the_past_12_months_among_adults": NaN,
+      "housing_insecurity_in_the_past_12_months_among_adults": NaN,
+      "obesity_among_adults": NaN
+    },
+    "any_disability_among_adults": {
+      "county_fips": 0.1863,
+      "org_count": -0.3918,
+      "total_revenue": -0.3296,
+      "total_expenses": -0.3265,
+      "total_gov_grants": -0.2815,
+      "total_org_grants": -0.2967,
+      "total_volunteers": -0.2295,
+      "avg_revenue": 0.0134,
+      "avg_expenses": 0.0275,
+      "volunteers_per_org": -0.0172,
+      "population_16_plus": -0.5368,
+      "unemployment_rate": NaN,
+      "median_household_income": -0.9102,
+      "per_capita_income": -0.8163,
+      "poverty_rate_all_people": NaN,
+      "any_disability_among_adults": 1.0,
+      "binge_drinking_among_adults": -0.6921,
+      "depression_among_adults": 0.1547,
+      "fair_or_poor_self_rated_health_status_among_adults": 0.9694,
+      "food_insecurity_in_the_past_12_months_among_adults": 0.8278,
+      "housing_insecurity_in_the_past_12_months_among_adults": 0.7178,
+      "obesity_among_adults": 0.7533
+    },
+    "binge_drinking_among_adults": {
+      "county_fips": -0.2641,
+      "org_count": 0.14,
+      "total_revenue": 0.1241,
+      "total_expenses": 0.123,
+      "total_gov_grants": 0.1071,
+      "total_org_grants": 0.1173,
+      "total_volunteers": 0.0871,
+      "avg_revenue": -0.0062,
+      "avg_expenses": -0.0141,
+      "volunteers_per_org": -0.0472,
+      "population_16_plus": 0.1741,
+      "unemployment_rate": NaN,
+      "median_household_income": 0.5555,
+      "per_capita_income": 0.3656,
+      "poverty_rate_all_people": NaN,
+      "any_disability_among_adults": -0.6921,
+      "binge_drinking_among_adults": 1.0,
+      "depression_among_adults": 0.378,
+      "fair_or_poor_self_rated_health_status_among_adults": -0.7195,
+      "food_insecurity_in_the_past_12_months_among_adults": -0.6173,
+      "housing_insecurity_in_the_past_12_months_among_adults": -0.5595,
+      "obesity_among_adults": -0.6028
+    },
+    "depression_among_adults": {
+      "county_fips": -0.1042,
+      "org_count": -0.3492,
+      "total_revenue": -0.3008,
+      "total_expenses": -0.2996,
+      "total_gov_grants": -0.2702,
+      "total_org_grants": -0.2847,
+      "total_volunteers": -0.2532,
+      "avg_revenue": -0.0304,
+      "avg_expenses": -0.0181,
+      "volunteers_per_org": -0.083,
+      "population_16_plus": -0.4364,
+      "unemployment_rate": NaN,
+      "median_household_income": -0.2159,
+      "per_capita_income": -0.2669,
+      "poverty_rate_all_people": NaN,
+      "any_disability_among_adults": 0.1547,
+      "binge_drinking_among_adults": 0.378,
+      "depression_among_adults": 1.0,
+      "fair_or_poor_self_rated_health_status_among_adults": 0.014,
+      "food_insecurity_in_the_past_12_months_among_adults": -0.1518,
+      "housing_insecurity_in_the_past_12_months_among_adults": -0.2403,
+      "obesity_among_adults": -0.0647
+    },
+    "fair_or_poor_self_rated_health_status_among_adults": {
+      "county_fips": 0.1714,
+      "org_count": -0.3044,
+      "total_revenue": -0.2514,
+      "total_expenses": -0.2481,
+      "total_gov_grants": -0.2067,
+      "total_org_grants": -0.2289,
+      "total_volunteers": -0.1762,
+      "avg_revenue": 0.0366,
+      "avg_expenses": 0.0496,
+      "volunteers_per_org": -0.0065,
+      "population_16_plus": -0.4174,
+      "unemployment_rate": NaN,
+      "median_household_income": -0.8895,
+      "per_capita_income": -0.8186,
+      "poverty_rate_all_people": NaN,
+      "any_disability_among_adults": 0.9694,
+      "binge_drinking_among_adults": -0.7195,
+      "depression_among_adults": 0.014,
+      "fair_or_poor_self_rated_health_status_among_adults": 1.0,
+      "food_insecurity_in_the_past_12_months_among_adults": 0.9188,
+      "housing_insecurity_in_the_past_12_months_among_adults": 0.8334,
+      "obesity_among_adults": 0.8031
+    },
+    "food_insecurity_in_the_past_12_months_among_adults": {
+      "county_fips": 0.0911,
+      "org_count": -0.1769,
+      "total_revenue": -0.1416,
+      "total_expenses": -0.1384,
+      "total_gov_grants": -0.0984,
+      "total_org_grants": -0.1286,
+      "total_volunteers": -0.0893,
+      "avg_revenue": 0.0648,
+      "avg_expenses": 0.0731,
+      "volunteers_per_org": 0.0354,
+      "population_16_plus": -0.2443,
+      "unemployment_rate": NaN,
+      "median_household_income": -0.8132,
+      "per_capita_income": -0.7935,
+      "poverty_rate_all_people": NaN,
+      "any_disability_among_adults": 0.8278,
+      "binge_drinking_among_adults": -0.6173,
+      "depression_among_adults": -0.1518,
+      "fair_or_poor_self_rated_health_status_among_adults": 0.9188,
+      "food_insecurity_in_the_past_12_months_among_adults": 1.0,
+      "housing_insecurity_in_the_past_12_months_among_adults": 0.9807,
+      "obesity_among_adults": 0.8041
+    },
+    "housing_insecurity_in_the_past_12_months_among_adults": {
+      "county_fips": 0.0662,
+      "org_count": -0.1155,
+      "total_revenue": -0.0916,
+      "total_expenses": -0.0884,
+      "total_gov_grants": -0.0528,
+      "total_org_grants": -0.0821,
+      "total_volunteers": -0.0533,
+      "avg_revenue": 0.0704,
+      "avg_expenses": 0.077,
+      "volunteers_per_org": 0.0477,
+      "population_16_plus": -0.1512,
+      "unemployment_rate": NaN,
+      "median_household_income": -0.7309,
+      "per_capita_income": -0.7415,
+      "poverty_rate_all_people": NaN,
+      "any_disability_among_adults": 0.7178,
+      "binge_drinking_among_adults": -0.5595,
+      "depression_among_adults": -0.2403,
+      "fair_or_poor_self_rated_health_status_among_adults": 0.8334,
+      "food_insecurity_in_the_past_12_months_among_adults": 0.9807,
+      "housing_insecurity_in_the_past_12_months_among_adults": 1.0,
+      "obesity_among_adults": 0.7832
+    },
+    "obesity_among_adults": {
+      "county_fips": 0.1867,
+      "org_count": -0.3506,
+      "total_revenue": -0.3226,
+      "total_expenses": -0.3186,
+      "total_gov_grants": -0.2778,
+      "total_org_grants": -0.2974,
+      "total_volunteers": -0.2414,
+      "avg_revenue": -0.0016,
+      "avg_expenses": 0.0129,
+      "volunteers_per_org": -0.0071,
+      "population_16_plus": -0.3808,
+      "unemployment_rate": NaN,
+      "median_household_income": -0.7087,
+      "per_capita_income": -0.7408,
+      "poverty_rate_all_people": NaN,
+      "any_disability_among_adults": 0.7533,
+      "binge_drinking_among_adults": -0.6028,
+      "depression_among_adults": -0.0647,
+      "fair_or_poor_self_rated_health_status_among_adults": 0.8031,
+      "food_insecurity_in_the_past_12_months_among_adults": 0.8041,
+      "housing_insecurity_in_the_past_12_months_among_adults": 0.7832,
+      "obesity_among_adults": 1.0
     }
   },
   "suggested_scatter_pairs": [
     {
-      "x": "median_income",
-      "y": "education_pct"
+      "x": "total_revenue",
+      "y": "total_expenses"
     },
     {
-      "x": "median_income",
-      "y": "education_pct"
+      "x": "avg_revenue",
+      "y": "avg_expenses"
     },
     {
-      "x": "retention_rate",
-      "y": "engagement_score"
+      "x": "food_insecurity_in_the_past_12_months_among_adults",
+      "y": "housing_insecurity_in_the_past_12_months_among_adults"
     },
     {
-      "x": "retention_rate",
-      "y": "engagement_score"
+      "x": "org_count",
+      "y": "total_org_grants"
     },
     {
-      "x": "funding",
-      "y": "volunteer_hours"
+      "x": "any_disability_among_adults",
+      "y": "fair_or_poor_self_rated_health_status_among_adults"
     },
     {
-      "x": "funding",
-      "y": "revenue"
+      "x": "total_expenses",
+      "y": "total_gov_grants"
     }
   ]
 }
